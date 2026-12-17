@@ -1,0 +1,129 @@
+name: Desktop release
+
+# Builds the desktop app (Tauri) for Windows, macOS and Linux.
+#   push a tag vX.Y.Z   -> builds and attaches the installers to a GitHub release
+#   run manually        -> builds only; installers are kept as workflow artifacts
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  prepare:
+    name: Test web app and prepare data
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: pdo_sqlite, mbstring
+          coverage: none
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Install Laravel dependencies
+        working-directory: webapp
+        run: |
+          composer install --no-interaction --prefer-dist --no-progress
+          cp .env.example .env
+          php artisan key:generate
+      - name: Import the bank and test the web application
+        working-directory: webapp
+        run: |
+          touch database/database.sqlite
+          php artisan migrate --force
+          php artisan bank:import
+          php artisan test
+          node --test tests/js
+      - name: Prepare desktop front end, database and parity fixture
+        run: node desktop/scripts/prepare.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: desktop-data
+          retention-days: 3
+          path: |
+            desktop/dist
+            desktop/src-tauri/resources/bank.sqlite
+            desktop/src-tauri/tests/parity.json
+
+  build:
+    name: Build ${{ matrix.name }}
+    needs: prepare
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: macOS (universal)
+            os: macos-latest
+            args: --target universal-apple-darwin
+            targets: aarch64-apple-darwin,x86_64-apple-darwin
+          - name: Linux
+            os: ubuntu-22.04
+            args: ''
+            targets: ''
+          - name: Windows
+            os: windows-latest
+            args: ''
+            targets: ''
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: desktop-data
+          path: desktop
+      - name: Install Linux build dependencies
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-dev libappindicator3-dev librsvg2-dev patchelf libxdo-dev libssl-dev build-essential
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.targets }}
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: desktop/src-tauri
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Install the Tauri CLI
+        working-directory: desktop
+        run: npm ci
+      - name: Test the Rust API against the Laravel responses
+        working-directory: desktop/src-tauri
+        run: cargo test
+      - uses: tauri-apps/tauri-action@v0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          projectPath: desktop
+          args: ${{ matrix.args }}
+          tagName: ${{ startsWith(github.ref, 'refs/tags/') && github.ref_name || '' }}
+          releaseName: 'EndoMet & Gastro question bank ${{ github.ref_name }}'
+          releaseBody: |
+            Desktop application for Windows, macOS and Linux. Works offline; progress is stored on your computer.
+
+            The installers are not code-signed, so the system warns on first start:
+            - Windows: "Windows protected your PC" → More info → Run anyway.
+            - macOS: right-click the app → Open (or System Settings → Privacy & Security → Open Anyway).
+
+            Answers come from student marks and AI review, not from an official key.
+          releaseDraft: false
+          prerelease: false
+      - uses: actions/upload-artifact@v4
+        with:
+          name: installers-${{ runner.os }}
+          retention-days: 14
+          if-no-files-found: error
+          path: |
+            desktop/src-tauri/target/**/release/bundle/**/*.dmg
+            desktop/src-tauri/target/**/release/bundle/**/*.app.tar.gz
+            desktop/src-tauri/target/**/release/bundle/**/*.msi
+            desktop/src-tauri/target/**/release/bundle/**/*.exe
+            desktop/src-tauri/target/**/release/bundle/**/*.deb
+            desktop/src-tauri/target/**/release/bundle/**/*.rpm
+            desktop/src-tauri/target/**/release/bundle/**/*.AppImage

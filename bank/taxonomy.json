@@ -1,0 +1,1049 @@
+{
+    "schema": "emgbank.taxonomy/1",
+    "source": "Official examination syllabus, section 9 of EndoMet_Gastro_Master_Prompt.docx",
+    "notes": [
+        "Hierarchy: Subject → Topic → Subtopic. IDs are stable.",
+        "Subtopic \"<topic>.0 General / other\" is an added catch-all for questions that fit the topic but none of its official subtopics.",
+        "Subject X holds questions outside the official syllabus; they are preserved, never excluded.",
+        "Classify by the principal knowledge required: medical management → Endocrinology/Gastroenterology/Internal Medicine; surgical management → General Surgery. Diabetes mellitus belongs to Internal Medicine in this syllabus."
+    ],
+    "subjects": [
+        {
+            "id": "A",
+            "name": "Internal Medicine",
+            "official": true,
+            "topics": [
+                {
+                    "id": "A1",
+                    "name": "Diabetes mellitus",
+                    "official": true,
+                    "subtopics": [
+                        {
+                            "id": "A1.1",
+                            "name": "Diagnosis and classification",
+                            "official": true
+                        },
+                        {
+                            "id": "A1.2",
+                            "name": "Pathophysiology",
+                            "official": true
+                        },
+                        {
+                            "id": "A1.3",
+                            "name": "Management and therapies",
+                            "official": true
+                        },
+                        {
+                            "id": "A1.4",
+                            "name": "Acute complications",
+                            "official": true
+                        },
+                        {
+                            "id": "A1.5",
+                            "name": "Chronic complications",
+                            "official": true
+                        },
+                        {
+                            "id": "A1.6",
+                            "name": "Guidelines",
+                            "official": true
+                        },
+                        {
+                            "id": "A1.0",
+                            "name": "General / other",
+                            "official": false
+                        }
+                    ]
+                },
+                {
+                    "id": "A2",
+                    "name": "Disorders of lipoprotein metabolism",
+                    "official": true,
+                    "subtopics": [
+                        {
+                            "id": "A2.1",
+                            "name": "Diagnosis and classification",
+                            "official": true
+                        },
+                        {
+                            "id": "A2.2",
+                            "name": "Pathophysiology",
+                            "official": true
+                        },
+                        {
+                            "id": "A2.3",
+                            "name": "Management and therapies",
+                            "official": true
+                        },
+                        {
+                            "id": "A2.4",
+                            "name": "Guidelines",
+                            "official": true
+                        },
+                        {
+                            "id": "A2.0",
+                            "name": "General / other",
+                            "official": false
+                        }
+                    ]
+                },
+                {
+                    "id": "A3",
+                    "name": "Arterial hypertension",
+                    "official": true,
+                    "subtopics": [
+                        {
+                            "id": "A3.1",
+                            "name": "Clinical approach to arterial hypertension",
+                            "official": true
+                        },
+                        {
+                            "id": "A3.2",
+                            "name": "Resistant hypertension",
+                            "official": true
+                        },
+                        {
+                            "id": "A3.3",
+                            "name": "Malignant hypertension",
+                            "official": true
+                        },
+                        {
+                            "id": "A3.4",
+                            "name": "Management and therapies",
+                            "official": true
+                        },
+                        {
+                            "id": "A3.5",
+                            "name": "Guidelines",
+                            "official": true
+                        },
+                        {
+                            "id": "A3.0",
+                            "name": "General / other",
+                            "official": false
+                        }
+                    ],
+                    "note": "Pheochromocytoma and aldosterone-producing adenoma are excluded from this topic and primarily classified under Endocrinology."
+                },
+                {
+                    "id": "A4",
+                    "name": "Purines and pyrimidines",
+                    "official": true,
+                    "subtopics": [
+                        {
+                            "id": "A4.1",
+                            "name": "Metabolism and associated disorders",
+                            "official": true
+                        },
+                        {
+                            "id": "A4.0",
+                            "name": "General / other",
+                            "official": false
+                        }
+                    ]
+                },
+                {
+                    "id": "A5",
+                    "name": "Homocysteine",
+                    "official": true,
+                    "subtopics": [
+                        {
+                            "id": "A5.1",
+                            "name": "Metabolism and associated disorders",
+                            "official": true
+                        },
+                        {
+                            "id": "A5.0",
+                            "name": "General / other",
+                            "official": false
+                        }
+                    ]
+                },
+                {
+                    "id": "A6",
+                    "name": "Inherited metabolic disorders",
+                    "official": true,
+                    "subtopics": [
+                        {
+                            "id": "A6.1",
+                            "name": "Inborn errors of metabolism",
+                            "official": true
+                        },
+                        {
+                            "id": "A6.2",
+                            "name": "Screening",
+                            "official": true
+                        },
+                        {
+                            "id": "A6.0",
+                            "name": "General / other",
+                            "official": false
+                        }
+                    ]
+                },
+                {
+                    "id": "A7",
+                    "name": "Acquired metabolic disorders",
+                    "official": true,
+                    "subtopics": [
+                        {
+                            "id": "A7.1",
+                            "name": "Neoplastic cachexia",
+                            "official": true
+                        },
+                        {
+                            "id": "A7.0",
+                            "name": "General / other",
+                            "official": false
+                        }
+                    ]
+                },
+                {
+                    "id": "A8",
+                    "name": "Iron and copper metabolism",
+                    "official": true,
+                    "subtopics": [
+                        {
+                            "id": "A8.1",
+                            "name": "Inherited and acquired disorders",
+                            "official": true
+                        },
+                        {
+                            "id": "A8.2",
+                            "name": "Hemochromatosis",
+                            "official": true
+                        },
+                        {
+                            "id": "A8.3",
+                            "name": "Iron-loading anemia",
+                            "official": true
+                        },
+                        {
+                            "id": "A8.4",
+                            "name": "Anemia of chronic disease",
+                            "official": true
+                        },
+                        {
+                            "id": "A8.5",
+                            "name": "Wilson disease",
+                            "official": true
+                        },
+                        {
+                            "id": "A8.0",
+                            "name": "General / other",
+                            "official": false
+                        }
+                    ]
+                },
+                {
+                    "id": "A9",
+                    "name": "Alpha-1 antitrypsin deficiency",
+                    "official": true,
+                    "subtopics": [
+                        {
+                            "id": "A9.0",
+                            "name": "General / other",
+                            "official": false
+                        }
+                    ]
+                },
+                {
+                    "id": "A10",
+                    "name": "Porphyrias",
+                    "official": true,
+                    "subtopics": [
+                        {
+                            "id": "A10.1",
+                            "name": "Heme biosynthetic pathway",
+                            "official": true
+                        },
+                        {
+                            "id": "A10.2",
+                            "name": "Associated metabolic and enzymatic disorders",
+                            "official": true
+                        },
+                        {
+                            "id": "A10.0",
+                            "name": "General / other",
+                            "official": false
+                        }
+                    ]
+                },
+                {
+                    "id": "A11",
+                    "name": "Hyperbilirubinemias",
+                    "official": true,
+                    "subtopics": [
+                        {
+                            "id": "A11.0",
+                            "name": "General / other",
+                            "official": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "B",
+            "name": "General Surgery",
+            "official": true,
+            "topics": [
+                {
+                    "id": "B1",
+                    "name": "Esophagus",
+                    "official": true,
+                    "subtopics": [
+                        {
+                            "id": "B1.1",
+                            "name": "Gastroesophageal reflux disease and its complications: surgical perspective",
+                            "official": true
+                        },
+                        {
+                            "id": "B1.2",
+                            "name": "Esophageal diverticula",
+                            "official": true
+                        },
+                        {
+                            "id": "B1.3",
+                            "name": "Achalasia: surgical perspective",
+                            "official": true
+                        },
+                        {
+                            "id": "B1.4",
+                            "name": "Preneoplastic lesions and carcinomas: surgical aspects",
+                            "official": true
+                        },
+                        {
+                            "id": "B1.0",
+                            "name": "General / other",
+                            "official": false
+                        }
+                    ]
+                },
+                {
+                    "id": "B2",
+                    "name": "Stomach",
+                    "official": true,
+                    "subtopics": [
+                        {
+                            "id": "B2.1",
+                            "name": "Peptic ulcer and complicated ulcer disease: surgical management",
+                            "official": true
+                        },
+                        {
+                            "id": "B2.2",
+                            "name": "Early gastric cancer: surgical perspective",
+                            "official": true
+                        },
+                        {
+                            "id": "B2.3",
+                            "name": "Gastric neoplasms: surgical perspective",
+                            "official": true
+                        },
+                        {
+                            "id": "B2.4",
+                            "name": "Acute and chronic upper gastrointestinal bleeding",
+                            "official": true
+                        },
+                        {
+                            "id": "B2.0",
+                            "name": "General / other",
+                            "official": false
+                        }
+                    ]
+                },
+                {
+                    "id": "B3",
+                    "name": "Gut / Small intestine",
+                    "official": true,
+                    "subtopics": [
+                        {
+                            "id": "B3.1",
+                            "name": "Physiopathology and clinical manifestations of intestinal malabsorption",
+                            "official": true
+                        },
+                        {
+                            "id": "B3.2",
+                            "name": "Chronic diarrhea",
+                            "official": true
+                        },
+                        {
+                            "id": "B3.3",
+                            "name": "Meckel’s diverticulum",
+                            "official": true
+                        },
+                        {
+                            "id": "B3.4",
+                            "name": "Intestinal obstruction",
+                            "official": true
+                        },
+                        {
+                            "id": "B3.5",
+                            "name": "Mesenteric ischemia",
+                            "official": true
+                        },
+                        {
+                            "id": "B3.0",
+                            "name": "General / other",
+                            "official": false
+                        }
+                    ]
+                },
+                {
+                    "id": "B4",
+                    "name": "Colon and rectum",
+                    "official": true,
+                    "subtopics": [
+                        {
+                            "id": "B4.1",
+                            "name": "Physiopathology",
+                            "official": true
+                        },
+                        {
+                            "id": "B4.2",
+                            "name": "Complicated diverticular disease",
+                            "official": true
+                        },
+                        {
+                            "id": "B4.3",
+                            "name": "Appendicitis",
+                            "official": true
+                        },
+                        {
+                            "id": "B4.4",
+                            "name": "Appendicular mucocele",
+                            "official": true
+                        },
+                        {
+                            "id": "B4.5",
+                            "name": "Obstruction",
+                            "official": true
+                        },
+                        {
+                            "id": "B4.6",
+                            "name": "Constipation",
+                            "official": true
+                        },
+                        {
+                            "id": "B4.7",
+                            "name": "Colon polyps",
+                            "official": true
+                        },
+                        {
+                            "id": "B4.8",
+                            "name": "Crohn’s disease: surgical management",
+                            "official": true
+                        },
+                        {
+                            "id": "B4.9",
+                            "name": "Ulcerative colitis: surgical management",
+                            "official": true
+                        },
+                        {
+                            "id": "B4.10",
+                            "name": "Colon and rectal neoplasms: surgical management",
+                            "official": true
+                        },
+                        {
+                            "id": "B4.0",
+                            "name": "General / other",
+                            "official": false
+                        }
+                    ]
+                },
+                {
+                    "id": "B5",
+                    "name": "Pancreas",
+                    "official": true,
+                    "subtopics": [
+                        {
+                            "id": "B5.1",
+                            "name": "Acute pancreatitis",
+                            "official": true
+                        },
+                        {
+                            "id": "B5.2",
+                            "name": "Chronic pancreatitis",
+                            "official": true
+                        },
+                        {
+                            "id": "B5.3",
+                            "name": "Pancreatic cancer",
+                            "official": true
+                        },
+                        {
+                            "id": "B5.0",
+                            "name": "General / other",
+                            "official": false
+                        }
+                    ]
+                },
+                {
+                    "id": "B6",
+                    "name": "Liver and gallbladder",
+                    "official": true,
+                    "subtopics": [
+                        {
+                            "id": "B6.1",
+                            "name": "Diagnostic approach to liver diseases",
+                            "official": true
+                        },
+                        {
+                            "id": "B6.2",
+                            "name": "Differential diagnosis of jaundice",
+                            "official": true
+                        },
+                        {
+                            "id": "B6.3",
+                            "name": "Symptomatic gallbladder stones",
+                            "official": true
+                        },
+                        {
+                            "id": "B6.4",
+                            "name": "Liver cirrhosis",
+                            "official": true
+                        },
+                        {
+                            "id": "B6.5",
+                            "name": "Chronic liver failure",
+                            "official": true
+                        },
+                        {
+                            "id": "B6.6",
+                            "name": "Primary liver tumors",
+                            "official": true
+                        },
+                        {
+                            "id": "B6.7",
+                            "name": "Secondary liver tumors",
+                            "official": true
+                        },
+                        {
+                            "id": "B6.0",
+                            "name": "General / other",
+                            "official": false
+                        }
+                    ]
+                },
+                {
+                    "id": "B7",
+                    "name": "Thyroid gland (surgery)",
+                    "official": true,
+                    "subtopics": [
+                        {
+                            "id": "B7.1",
+                            "name": "Surgical treatment of benign thyroid diseases",
+                            "official": true
+                        },
+                        {
+                            "id": "B7.2",
+                            "name": "Surgical treatment of malignant thyroid diseases",
+                            "official": true
+                        },
+                        {
+                            "id": "B7.0",
+                            "name": "General / other",
+                            "official": false
+                        }
+                    ]
+                },
+                {
+                    "id": "B8",
+                    "name": "Adrenal glands (surgery)",
+                    "official": true,
+                    "subtopics": [
+                        {
+                            "id": "B8.1",
+                            "name": "Surgical approaches to Cushing’s syndrome",
+                            "official": true
+                        },
+                        {
+                            "id": "B8.2",
+                            "name": "Hyperaldosteronism",
+                            "official": true
+                        },
+                        {
+                            "id": "B8.3",
+                            "name": "Pheochromocytoma",
+                            "official": true
+                        },
+                        {
+                            "id": "B8.4",
+                            "name": "Adrenal incidentalomas",
+                            "official": true
+                        },
+                        {
+                            "id": "B8.5",
+                            "name": "Malignant adrenal diseases",
+                            "official": true
+                        },
+                        {
+                            "id": "B8.0",
+                            "name": "General / other",
+                            "official": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "C",
+            "name": "Endocrinology",
+            "official": true,
+            "topics": [
+                {
+                    "id": "C1",
+                    "name": "Endocrine system",
+                    "official": true,
+                    "subtopics": [
+                        {
+                            "id": "C1.1",
+                            "name": "Definition",
+                            "official": true
+                        },
+                        {
+                            "id": "C1.2",
+                            "name": "General anatomy and physiology",
+                            "official": true
+                        },
+                        {
+                            "id": "C1.3",
+                            "name": "Hormone synthesis and secretion",
+                            "official": true
+                        },
+                        {
+                            "id": "C1.4",
+                            "name": "Hormonal action and physiological function",
+                            "official": true
+                        },
+                        {
+                            "id": "C1.0",
+                            "name": "General / other",
+                            "official": false
+                        }
+                    ]
+                },
+                {
+                    "id": "C2",
+                    "name": "Hypothalamic–pituitary axes",
+                    "official": true,
+                    "subtopics": [
+                        {
+                            "id": "C2.1",
+                            "name": "Hyperprolactinemia",
+                            "official": true
+                        },
+                        {
+                            "id": "C2.2",
+                            "name": "Acromegaly",
+                            "official": true
+                        },
+                        {
+                            "id": "C2.3",
+                            "name": "Cushing’s disease",
+                            "official": true
+                        },
+                        {
+                            "id": "C2.4",
+                            "name": "Hypopituitarism",
+                            "official": true
+                        },
+                        {
+                            "id": "C2.5",
+                            "name": "Diabetes insipidus",
+                            "official": true
+                        },
+                        {
+                            "id": "C2.6",
+                            "name": "Syndrome of inappropriate antidiuretic hormone secretion (SIADH)",
+                            "official": true
+                        },
+                        {
+                            "id": "C2.0",
+                            "name": "General / other",
+                            "official": false
+                        }
+                    ]
+                },
+                {
+                    "id": "C3",
+                    "name": "Thyroid gland",
+                    "official": true,
+                    "subtopics": [
+                        {
+                            "id": "C3.1",
+                            "name": "Hypothyroidism",
+                            "official": true
+                        },
+                        {
+                            "id": "C3.2",
+                            "name": "Hyperthyroidism",
+                            "official": true
+                        },
+                        {
+                            "id": "C3.3",
+                            "name": "Benign thyroid nodules",
+                            "official": true
+                        },
+                        {
+                            "id": "C3.4",
+                            "name": "Malignant thyroid nodules",
+                            "official": true
+                        },
+                        {
+                            "id": "C3.0",
+                            "name": "General / other",
+                            "official": false
+                        }
+                    ]
+                },
+                {
+                    "id": "C4",
+                    "name": "Parathyroid glands and metabolic osteopathies",
+                    "official": true,
+                    "subtopics": [
+                        {
+                            "id": "C4.1",
+                            "name": "Primary hyperparathyroidism",
+                            "official": true
+                        },
+                        {
+                            "id": "C4.2",
+                            "name": "Secondary hyperparathyroidism",
+                            "official": true
+                        },
+                        {
+                            "id": "C4.3",
+                            "name": "Hypoparathyroidism",
+                            "official": true
+                        },
+                        {
+                            "id": "C4.4",
+                            "name": "Osteoporosis",
+                            "official": true
+                        },
+                        {
+                            "id": "C4.5",
+                            "name": "Osteomalacia",
+                            "official": true
+                        },
+                        {
+                            "id": "C4.0",
+                            "name": "General / other",
+                            "official": false
+                        }
+                    ]
+                },
+                {
+                    "id": "C5",
+                    "name": "Adrenal glands",
+                    "official": true,
+                    "subtopics": [
+                        {
+                            "id": "C5.1",
+                            "name": "Cushing’s syndrome",
+                            "official": true
+                        },
+                        {
+                            "id": "C5.2",
+                            "name": "Hyperaldosteronism",
+                            "official": true
+                        },
+                        {
+                            "id": "C5.3",
+                            "name": "Pheochromocytoma",
+                            "official": true
+                        },
+                        {
+                            "id": "C5.4",
+                            "name": "Addison’s disease",
+                            "official": true
+                        },
+                        {
+                            "id": "C5.5",
+                            "name": "Congenital adrenal hyperplasia",
+                            "official": true
+                        },
+                        {
+                            "id": "C5.0",
+                            "name": "General / other",
+                            "official": false
+                        }
+                    ]
+                },
+                {
+                    "id": "C6",
+                    "name": "Gonads",
+                    "official": true,
+                    "subtopics": [
+                        {
+                            "id": "C6.1",
+                            "name": "Disorders of sexual differentiation",
+                            "official": true
+                        },
+                        {
+                            "id": "C6.2",
+                            "name": "Male hypogonadism",
+                            "official": true
+                        },
+                        {
+                            "id": "C6.3",
+                            "name": "Female hypogonadism",
+                            "official": true
+                        },
+                        {
+                            "id": "C6.4",
+                            "name": "Disorders of the menstrual cycle",
+                            "official": true
+                        },
+                        {
+                            "id": "C6.0",
+                            "name": "General / other",
+                            "official": false
+                        }
+                    ]
+                },
+                {
+                    "id": "C7",
+                    "name": "Growth and puberty disorders",
+                    "official": true,
+                    "subtopics": [
+                        {
+                            "id": "C7.1",
+                            "name": "Short stature",
+                            "official": true
+                        },
+                        {
+                            "id": "C7.2",
+                            "name": "Tall stature",
+                            "official": true
+                        },
+                        {
+                            "id": "C7.3",
+                            "name": "Delayed puberty",
+                            "official": true
+                        },
+                        {
+                            "id": "C7.4",
+                            "name": "Precocious puberty",
+                            "official": true
+                        },
+                        {
+                            "id": "C7.0",
+                            "name": "General / other",
+                            "official": false
+                        }
+                    ]
+                },
+                {
+                    "id": "C8",
+                    "name": "MEN and APS",
+                    "official": true,
+                    "subtopics": [
+                        {
+                            "id": "C8.1",
+                            "name": "Multiple endocrine neoplasia",
+                            "official": true
+                        },
+                        {
+                            "id": "C8.2",
+                            "name": "Autoimmune polyendocrine syndromes",
+                            "official": true
+                        },
+                        {
+                            "id": "C8.0",
+                            "name": "General / other",
+                            "official": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "D",
+            "name": "Gastroenterology",
+            "official": true,
+            "topics": [
+                {
+                    "id": "D1",
+                    "name": "Esophageal diseases and motility",
+                    "official": true,
+                    "subtopics": [
+                        {
+                            "id": "D1.1",
+                            "name": "Dysphagia",
+                            "official": true
+                        },
+                        {
+                            "id": "D1.2",
+                            "name": "Achalasia",
+                            "official": true
+                        },
+                        {
+                            "id": "D1.3",
+                            "name": "Benign esophageal tumors",
+                            "official": true
+                        },
+                        {
+                            "id": "D1.4",
+                            "name": "Malignant esophageal tumors",
+                            "official": true
+                        },
+                        {
+                            "id": "D1.0",
+                            "name": "General / other",
+                            "official": false
+                        }
+                    ]
+                },
+                {
+                    "id": "D2",
+                    "name": "Gastric diseases",
+                    "official": true,
+                    "subtopics": [
+                        {
+                            "id": "D2.1",
+                            "name": "Acute gastritis",
+                            "official": true
+                        },
+                        {
+                            "id": "D2.2",
+                            "name": "Chronic gastritis",
+                            "official": true
+                        },
+                        {
+                            "id": "D2.3",
+                            "name": "Peptic ulcer disease",
+                            "official": true
+                        },
+                        {
+                            "id": "D2.4",
+                            "name": "Gastroesophageal reflux disease",
+                            "official": true
+                        },
+                        {
+                            "id": "D2.5",
+                            "name": "Gastric cancer",
+                            "official": true
+                        },
+                        {
+                            "id": "D2.0",
+                            "name": "General / other",
+                            "official": false
+                        }
+                    ]
+                },
+                {
+                    "id": "D3",
+                    "name": "Intestinal diseases",
+                    "official": true,
+                    "subtopics": [
+                        {
+                            "id": "D3.1",
+                            "name": "Coeliac disease",
+                            "official": true
+                        },
+                        {
+                            "id": "D3.2",
+                            "name": "Crohn’s disease",
+                            "official": true
+                        },
+                        {
+                            "id": "D3.3",
+                            "name": "Ulcerative colitis",
+                            "official": true
+                        },
+                        {
+                            "id": "D3.4",
+                            "name": "Irritable bowel syndrome",
+                            "official": true
+                        },
+                        {
+                            "id": "D3.5",
+                            "name": "Colon cancer",
+                            "official": true
+                        },
+                        {
+                            "id": "D3.0",
+                            "name": "General / other",
+                            "official": false
+                        }
+                    ]
+                },
+                {
+                    "id": "D4",
+                    "name": "Liver diseases",
+                    "official": true,
+                    "subtopics": [
+                        {
+                            "id": "D4.1",
+                            "name": "Acute viral hepatitis",
+                            "official": true
+                        },
+                        {
+                            "id": "D4.2",
+                            "name": "Chronic viral hepatitis",
+                            "official": true
+                        },
+                        {
+                            "id": "D4.3",
+                            "name": "Hepatic steatosis",
+                            "official": true
+                        },
+                        {
+                            "id": "D4.4",
+                            "name": "Autoimmune hepatitis",
+                            "official": true
+                        },
+                        {
+                            "id": "D4.5",
+                            "name": "Wilson disease",
+                            "official": true
+                        },
+                        {
+                            "id": "D4.6",
+                            "name": "Hemochromatosis",
+                            "official": true
+                        },
+                        {
+                            "id": "D4.0",
+                            "name": "General / other",
+                            "official": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "X",
+            "name": "Other / Outside official syllabus",
+            "official": false,
+            "topics": [
+                {
+                    "id": "X1",
+                    "name": "Outside the official syllabus",
+                    "official": false,
+                    "subtopics": [
+                        {
+                            "id": "X1.0",
+                            "name": "General / other",
+                            "official": false
+                        }
+                    ]
+                },
+                {
+                    "id": "X2",
+                    "name": "Unclassifiable / insufficient information",
+                    "official": false,
+                    "subtopics": [
+                        {
+                            "id": "X2.0",
+                            "name": "General / other",
+                            "official": false
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

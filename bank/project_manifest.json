@@ -1,0 +1,94 @@
+{
+    "project": "Endocrine, Metabolic and Gastroenteric Diseases — exam question bank",
+    "bank_version": "1.0.0",
+    "updated": "2026-12-16",
+    "current_phase": "Phases 1–7 complete — bank finalised, application built and tested locally (not deployed); see README.md and TEST_REPORT.md",
+    "documents_received": {
+        "SRC-001": "00 Endocrine metabolic and gastroenteric diseases.docx",
+        "SRC-002": "13 gennaio 2025 (96_100).pdf",
+        "SRC-003": "Copia di EMG written test january 2024 - most of the new mcqs (don_t look at the answers).docx",
+        "SRC-004": "Exam 16th February 2023 (do not look at the answers).docx",
+        "SRC-005": "Exam 18th February 2022 (SOME ANSWERS ARE WRONG!)(2).docx",
+        "SRC-006": "Exam 18th February 2022 (SOME ANSWERS ARE WRONG!).docx",
+        "SRC-007": "Exam 19th February 2024.docx",
+        "SRC-008": "Gastro&Endo February 2023 update(1).docx",
+        "SRC-009": "Gastro&Endo February 2023 update-2.docx",
+        "SRC-010": "Gastro&Endo February 2023 update.docx",
+        "SRC-011": "January 2026- 92_100.PDF.docx",
+        "SRC-012": "January 2026- 92_100.PDF.pdf",
+        "SRC-013": "writtenquestions .docx",
+        "SRC-014": "writtenquestions_.docx"
+    },
+    "documents_processed": [
+        "SRC-001",
+        "SRC-002",
+        "SRC-003",
+        "SRC-004",
+        "SRC-005",
+        "SRC-006",
+        "SRC-007",
+        "SRC-008",
+        "SRC-009",
+        "SRC-010",
+        "SRC-011",
+        "SRC-012",
+        "SRC-013",
+        "SRC-014"
+    ],
+    "documents_remaining": [],
+    "last_completed_unit": "all chunks of all sources (see audit_report.csv)",
+    "extracted_question_occurrences": 2939,
+    "canonical_questions": 1083,
+    "unresolved_extraction_issues": 262,
+    "documented_uncertainties": 1936,
+    "audit_status": {
+        "chunks": 97,
+        "reconciled": 20,
+        "with_uncertainties": 77,
+        "unresolved": 0,
+        "disc": 39,
+        "disc_resolved": 38,
+        "first": 2939,
+        "second": 2937,
+        "added": 0
+    },
+    "acceptance_checks_all_pass": true,
+    "deliverables": [
+        "sources.json",
+        "question_occurrences.json",
+        "question_bank.json",
+        "taxonomy.json",
+        "audit_report.csv",
+        "question_bank.csv",
+        "unresolved_issues.csv",
+        "completeness_report.md",
+        "project_manifest.json",
+        "media_manifest.json",
+        "media/",
+        "acceptance_checks.json",
+        "id_registry.json"
+    ],
+    "pipeline": {
+        "php tools/bank/inventory.php": "Phase 1: hash, describe and dump every source",
+        "php tools/bank/make_chunks.php": "split sources into extraction chunks",
+        "(extraction + independent audit per chunk)": "Phase 2+3: bank/work/extract/*.json, bank/work/audit/*.json",
+        "php tools/bank/build_occurrences.php": "Phase 3: deterministic coverage/fidelity checks, occurrence IDs, audit_report.csv",
+        "php tools/bank/cluster_occurrences.php": "Phase 4: exact-duplicate clusters and candidate families",
+        "(reviewed dedup decisions)": "bank/work/dedup/decision_*.json",
+        "php tools/bank/build_canonical.php": "Phase 4: canonical IDs, options, answer mapping, recurrence, shuffle safety",
+        "(blind review + adjudication)": "bank/work/classify/result_*.json, final_*.json",
+        "php tools/bank/finalize_bank.php": "Phase 5: final files, reports, acceptance checks"
+    },
+    "changelog": [
+        {
+            "version": "1.0.0",
+            "date": "2026-12-16",
+            "changes": "Initial bank built from 14 source documents."
+        }
+    ],
+    "known_limitations": [
+        "No official answer keys exist in the sources; no external medical-literature verification was performed.",
+        "Questions transcribed from scans/screenshots cannot be verified by text comparison (two independent reading passes only).",
+        "The Rust tooling requested for this project could not be executed on the build machine (Windows Smart App Control blocks locally compiled binaries); the deterministic pipeline is implemented in PHP."
+    ]
+}

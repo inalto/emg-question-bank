@@ -1,0 +1,1559 @@
+{
+    "schema": "emgbank.sources/1",
+    "total_source_documents": 14,
+    "sources": [
+        {
+            "source_id": "SRC-001",
+            "original_filename": "00 Endocrine metabolic and gastroenteric diseases.docx",
+            "file_type": "docx",
+            "bytes": 1098862,
+            "sha256": "b5c058afb482453477fd2748c7f411fcd4019ac2d021980b897084896b9cec96",
+            "dump_dir": "work/dumps/SRC-001",
+            "accessible": true,
+            "zip_parts": 21,
+            "paragraphs_total": 900,
+            "paragraphs_nonempty": 761,
+            "tables": 0,
+            "images_referenced": 2,
+            "media_files": [
+                "word/media/image2.jpg",
+                "word/media/image1.jpg"
+            ],
+            "estimated_pages": 1,
+            "formatting_marks": {
+                "b": 123,
+                "i": 7,
+                "u": 1
+            },
+            "has_comments": false,
+            "has_footnotes": false,
+            "has_tracked_changes": false,
+            "text_chars": 41668,
+            "pages_note": "DOCX has no fixed pagination; estimated_pages comes from page-break hints only. The paragraph index is the authoritative locator.",
+            "content_modes": {
+                "selectable_text": true,
+                "embedded_images": true,
+                "scanned_pages": false
+            },
+            "body_text_sha256": "f92178a3e790be89ef44546cdcd06e456443c3a59f034d157716e940fad6241f",
+            "byte_identical_to": [],
+            "identical_body_text_to": [],
+            "source_family": "FAM-A",
+            "exam_session": null,
+            "document_kind": "compilation",
+            "exam_date": "several sessions recalled (January 2019 … June 2021)",
+            "subject_label": "All four subjects; headings by subject and examiner",
+            "answer_keys_present": "partial — bold options and inline recalled answers written by students",
+            "handwritten_annotations": false,
+            "description": "Student compilation of recalled written-test questions and oral-exam topics across several sessions; includes two photographs of a printed MCQ sheet.",
+            "question_occurrences_extracted": 489,
+            "processing_status": "fully_processed_and_audited",
+            "units_inspected": "900 paragraphs (761 non-empty)"
+        },
+        {
+            "source_id": "SRC-002",
+            "original_filename": "13 gennaio 2025 (96_100).pdf",
+            "file_type": "pdf",
+            "bytes": 3314795,
+            "sha256": "6546cb18497d43539539a483693c31ec5e10ad28279655cd757eb7a8c2754e4c",
+            "dump_dir": "work/dumps/SRC-002",
+            "accessible": true,
+            "pages": 50,
+            "page_images": [
+                {
+                    "index": 1,
+                    "object": 5,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-001.jpg"
+                },
+                {
+                    "index": 2,
+                    "object": 6,
+                    "width": 240,
+                    "height": 90,
+                    "file": "img-002.jpg"
+                },
+                {
+                    "index": 3,
+                    "object": 14,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-003.jpg"
+                },
+                {
+                    "index": 4,
+                    "object": 20,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-004.jpg"
+                },
+                {
+                    "index": 5,
+                    "object": 26,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-005.jpg"
+                },
+                {
+                    "index": 6,
+                    "object": 32,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-006.jpg"
+                },
+                {
+                    "index": 7,
+                    "object": 38,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-007.jpg"
+                },
+                {
+                    "index": 8,
+                    "object": 44,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-008.jpg"
+                },
+                {
+                    "index": 9,
+                    "object": 50,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-009.jpg"
+                },
+                {
+                    "index": 10,
+                    "object": 57,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-010.jpg"
+                },
+                {
+                    "index": 11,
+                    "object": 63,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-011.jpg"
+                },
+                {
+                    "index": 12,
+                    "object": 69,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-012.jpg"
+                },
+                {
+                    "index": 13,
+                    "object": 75,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-013.jpg"
+                },
+                {
+                    "index": 14,
+                    "object": 81,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-014.jpg"
+                },
+                {
+                    "index": 15,
+                    "object": 87,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-015.jpg"
+                },
+                {
+                    "index": 16,
+                    "object": 93,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-016.jpg"
+                },
+                {
+                    "index": 17,
+                    "object": 99,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-017.jpg"
+                },
+                {
+                    "index": 18,
+                    "object": 106,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-018.jpg"
+                },
+                {
+                    "index": 19,
+                    "object": 112,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-019.jpg"
+                },
+                {
+                    "index": 20,
+                    "object": 118,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-020.jpg"
+                },
+                {
+                    "index": 21,
+                    "object": 124,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-021.jpg"
+                },
+                {
+                    "index": 22,
+                    "object": 130,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-022.jpg"
+                },
+                {
+                    "index": 23,
+                    "object": 136,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-023.jpg"
+                },
+                {
+                    "index": 24,
+                    "object": 142,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-024.jpg"
+                },
+                {
+                    "index": 25,
+                    "object": 148,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-025.jpg"
+                },
+                {
+                    "index": 26,
+                    "object": 155,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-026.jpg"
+                },
+                {
+                    "index": 27,
+                    "object": 161,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-027.jpg"
+                },
+                {
+                    "index": 28,
+                    "object": 167,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-028.jpg"
+                },
+                {
+                    "index": 29,
+                    "object": 173,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-029.jpg"
+                },
+                {
+                    "index": 30,
+                    "object": 179,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-030.jpg"
+                },
+                {
+                    "index": 31,
+                    "object": 185,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-031.jpg"
+                },
+                {
+                    "index": 32,
+                    "object": 191,
+                    "width": 1428,
+                    "height": 656,
+                    "file": "img-032.jpg"
+                },
+                {
+                    "index": 33,
+                    "object": 197,
+                    "width": 1440,
+                    "height": 664,
+                    "file": "img-033.jpg"
+                },
+                {
+                    "index": 34,
+                    "object": 204,
+                    "width": 1432,
+                    "height": 588,
+                    "file": "img-034.jpg"
+                },
+                {
+                    "index": 35,
+                    "object": 210,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-035.jpg"
+                },
+                {
+                    "index": 36,
+                    "object": 216,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-036.jpg"
+                },
+                {
+                    "index": 37,
+                    "object": 222,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-037.jpg"
+                },
+                {
+                    "index": 38,
+                    "object": 228,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-038.jpg"
+                },
+                {
+                    "index": 39,
+                    "object": 234,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-039.jpg"
+                },
+                {
+                    "index": 40,
+                    "object": 240,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-040.jpg"
+                },
+                {
+                    "index": 41,
+                    "object": 246,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-041.jpg"
+                },
+                {
+                    "index": 42,
+                    "object": 253,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-042.jpg"
+                },
+                {
+                    "index": 43,
+                    "object": 259,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-043.jpg"
+                },
+                {
+                    "index": 44,
+                    "object": 265,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-044.jpg"
+                },
+                {
+                    "index": 45,
+                    "object": 271,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-045.jpg"
+                },
+                {
+                    "index": 46,
+                    "object": 277,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-046.jpg"
+                },
+                {
+                    "index": 47,
+                    "object": 283,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-047.jpg"
+                },
+                {
+                    "index": 48,
+                    "object": 289,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-048.jpg"
+                },
+                {
+                    "index": 49,
+                    "object": 295,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-049.jpg"
+                },
+                {
+                    "index": 50,
+                    "object": 302,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-050.jpg"
+                },
+                {
+                    "index": 51,
+                    "object": 308,
+                    "width": 1440,
+                    "height": 588,
+                    "file": "img-051.jpg"
+                }
+            ],
+            "pdf_notes": [],
+            "text_chars": 0,
+            "content_modes": {
+                "selectable_text": false,
+                "embedded_images": true,
+                "scanned_pages": true
+            },
+            "byte_identical_to": [],
+            "source_family": "FAM-B",
+            "exam_session": "2025-01-13",
+            "document_kind": "exam_session",
+            "exam_date": "2025-01-13",
+            "subject_label": null,
+            "answer_keys_present": "student's selected answers visible (ticked); filename reports a score of 96/100",
+            "handwritten_annotations": false,
+            "description": "Scanned PDF of Moodle screenshots of the 13 January 2025 written test, taken while the attempt was in progress.",
+            "question_occurrences_extracted": 102,
+            "processing_status": "fully_processed_and_audited",
+            "units_inspected": "50 pages"
+        },
+        {
+            "source_id": "SRC-003",
+            "original_filename": "Copia di EMG written test january 2024 - most of the new mcqs (don_t look at the answers).docx",
+            "file_type": "docx",
+            "bytes": 64314,
+            "sha256": "126e62a7c9613c6ba24c3f7966779f8d937e351ac8187ae45549e3103bca60fa",
+            "dump_dir": "work/dumps/SRC-003",
+            "accessible": true,
+            "zip_parts": 9,
+            "paragraphs_total": 697,
+            "paragraphs_nonempty": 697,
+            "tables": 0,
+            "images_referenced": 0,
+            "media_files": [],
+            "estimated_pages": 1,
+            "formatting_marks": {
+                "b": 30,
+                "color": 2808
+            },
+            "has_comments": false,
+            "has_footnotes": false,
+            "has_tracked_changes": false,
+            "text_chars": 15978,
+            "pages_note": "DOCX has no fixed pagination; estimated_pages comes from page-break hints only. The paragraph index is the authoritative locator.",
+            "content_modes": {
+                "selectable_text": true,
+                "embedded_images": false,
+                "scanned_pages": false
+            },
+            "body_text_sha256": "9052d584e993bdbe7756d0fa4e36a2ec1844aeb5640deee3ac64dd6632a2f3dc",
+            "byte_identical_to": [],
+            "identical_body_text_to": [],
+            "source_family": "FAM-C",
+            "exam_session": "2024-01",
+            "document_kind": "exam_session",
+            "exam_date": "January 2024",
+            "subject_label": null,
+            "answer_keys_present": "almost none (OCR text of screenshots; selections not preserved)",
+            "handwritten_annotations": false,
+            "description": "OCR-derived Word file of the January 2024 written test (\"most of the new MCQs\"). Noisy text, Moodle interface fragments.",
+            "question_occurrences_extracted": 56,
+            "processing_status": "fully_processed_and_audited",
+            "units_inspected": "697 paragraphs (697 non-empty)"
+        },
+        {
+            "source_id": "SRC-004",
+            "original_filename": "Exam 16th February 2023 (do not look at the answers).docx",
+            "file_type": "docx",
+            "bytes": 192841,
+            "sha256": "73f7d6dc827930a086e1c2eab37211af9cad79484e8e074a5947efe35fea1161",
+            "dump_dir": "work/dumps/SRC-004",
+            "accessible": true,
+            "zip_parts": 19,
+            "paragraphs_total": 1569,
+            "paragraphs_nonempty": 1172,
+            "tables": 198,
+            "images_referenced": 413,
+            "media_files": [
+                "word/media/image411.png",
+                "word/media/image1.png",
+                "word/media/image410.png",
+                "word/media/image413.png",
+                "word/media/image406.png"
+            ],
+            "estimated_pages": 1,
+            "formatting_marks": {
+                "color": 65,
+                "hl": 1,
+                "subscript": 6,
+                "superscript": 51,
+                "u": 2
+            },
+            "has_comments": false,
+            "has_footnotes": false,
+            "has_tracked_changes": false,
+            "text_chars": 29269,
+            "pages_note": "DOCX has no fixed pagination; estimated_pages comes from page-break hints only. The paragraph index is the authoritative locator.",
+            "content_modes": {
+                "selectable_text": true,
+                "embedded_images": true,
+                "scanned_pages": false
+            },
+            "body_text_sha256": "638fbe968c46d765605c113e08ebcfe3c38b71226ab0f8bbcb1a29f271d459f5",
+            "byte_identical_to": [],
+            "identical_body_text_to": [],
+            "source_family": "FAM-D",
+            "exam_session": "2023-02-16",
+            "document_kind": "exam_session",
+            "exam_date": "2023-02-16",
+            "subject_label": null,
+            "answer_keys_present": "almost none (selection icons exported for 4 questions only)",
+            "handwritten_annotations": false,
+            "description": "Moodle export of the 16 February 2023 written test (100 questions), attempt in progress.",
+            "question_occurrences_extracted": 100,
+            "processing_status": "fully_processed_and_audited",
+            "units_inspected": "1569 paragraphs (1172 non-empty)"
+        },
+        {
+            "source_id": "SRC-005",
+            "original_filename": "Exam 18th February 2022 (SOME ANSWERS ARE WRONG!)(2).docx",
+            "file_type": "docx",
+            "bytes": 187846,
+            "sha256": "00ee44830ccfb416b8f5854eb44c066a732906b39bd30423abfb67ef18780d34",
+            "dump_dir": "work/dumps/SRC-005",
+            "accessible": true,
+            "zip_parts": 17,
+            "paragraphs_total": 1364,
+            "paragraphs_nonempty": 964,
+            "tables": 200,
+            "images_referenced": 0,
+            "media_files": [],
+            "estimated_pages": 1,
+            "formatting_marks": {
+                "color": 59,
+                "superscript": 19,
+                "u": 5
+            },
+            "has_comments": false,
+            "has_footnotes": false,
+            "has_tracked_changes": false,
+            "text_chars": 28174,
+            "pages_note": "DOCX has no fixed pagination; estimated_pages comes from page-break hints only. The paragraph index is the authoritative locator.",
+            "content_modes": {
+                "selectable_text": true,
+                "embedded_images": false,
+                "scanned_pages": false
+            },
+            "body_text_sha256": "42a904529f73a42065ee54ef4f0b2daccae834ab6c5ce94e061f8327199e137a",
+            "byte_identical_to": [],
+            "identical_body_text_to": [],
+            "source_family": "FAM-E",
+            "exam_session": "2022-02-18",
+            "document_kind": "exam_session",
+            "exam_date": "2022-02-18",
+            "subject_label": null,
+            "answer_keys_present": "none visible in the file",
+            "title_warning": "Filename says \"SOME ANSWERS ARE WRONG!\"",
+            "handwritten_annotations": false,
+            "description": "Moodle export of the 18 February 2022 written test (100 questions). Second copy of SRC-006 with minor differences.",
+            "question_occurrences_extracted": 100,
+            "processing_status": "fully_processed_and_audited",
+            "units_inspected": "1364 paragraphs (964 non-empty)"
+        },
+        {
+            "source_id": "SRC-006",
+            "original_filename": "Exam 18th February 2022 (SOME ANSWERS ARE WRONG!).docx",
+            "file_type": "docx",
+            "bytes": 185188,
+            "sha256": "dd0da8d028b1d10e7b1134ba93eff08d5fea4a82b11f25bbd145ec6086c28108",
+            "dump_dir": "work/dumps/SRC-006",
+            "accessible": true,
+            "zip_parts": 14,
+            "paragraphs_total": 1364,
+            "paragraphs_nonempty": 963,
+            "tables": 200,
+            "images_referenced": 0,
+            "media_files": [],
+            "estimated_pages": 1,
+            "formatting_marks": {
+                "color": 57,
+                "superscript": 19,
+                "u": 5
+            },
+            "has_comments": false,
+            "has_footnotes": false,
+            "has_tracked_changes": false,
+            "text_chars": 28174,
+            "pages_note": "DOCX has no fixed pagination; estimated_pages comes from page-break hints only. The paragraph index is the authoritative locator.",
+            "content_modes": {
+                "selectable_text": true,
+                "embedded_images": false,
+                "scanned_pages": false
+            },
+            "body_text_sha256": "68de119fea332d34d872d5649389b0190193fc219ac00e598fd8485a7693f12a",
+            "byte_identical_to": [],
+            "identical_body_text_to": [],
+            "source_family": "FAM-E",
+            "exam_session": "2022-02-18",
+            "document_kind": "exam_session",
+            "exam_date": "2022-02-18",
+            "subject_label": null,
+            "answer_keys_present": "none visible in the file",
+            "title_warning": "Filename says \"SOME ANSWERS ARE WRONG!\"",
+            "handwritten_annotations": false,
+            "description": "Moodle export of the 18 February 2022 written test (100 questions).",
+            "question_occurrences_extracted": 100,
+            "processing_status": "fully_processed_and_audited",
+            "units_inspected": "1364 paragraphs (963 non-empty)"
+        },
+        {
+            "source_id": "SRC-007",
+            "original_filename": "Exam 19th February 2024.docx",
+            "file_type": "docx",
+            "bytes": 644360,
+            "sha256": "03333f311a748a60bffe534324a2686bc0cf4a9f9d84dd47847c7d69e1c19f0e",
+            "dump_dir": "work/dumps/SRC-007",
+            "accessible": true,
+            "zip_parts": 50,
+            "paragraphs_total": 21,
+            "paragraphs_nonempty": 21,
+            "tables": 0,
+            "images_referenced": 33,
+            "media_files": [
+                "word/media/image24.png",
+                "word/media/image29.png",
+                "word/media/image3.png",
+                "word/media/image32.png",
+                "word/media/image15.png",
+                "word/media/image33.png",
+                "word/media/image4.png",
+                "word/media/image28.png",
+                "word/media/image8.png",
+                "word/media/image11.png",
+                "word/media/image17.png",
+                "word/media/image20.png",
+                "word/media/image5.png",
+                "word/media/image16.png",
+                "word/media/image21.png",
+                "word/media/image9.png",
+                "word/media/image25.png",
+                "word/media/image12.png",
+                "word/media/image18.png",
+                "word/media/image1.png",
+                "word/media/image30.png",
+                "word/media/image22.png",
+                "word/media/image6.png",
+                "word/media/image13.png",
+                "word/media/image26.png",
+                "word/media/image2.png",
+                "word/media/image19.png",
+                "word/media/image31.png",
+                "word/media/image27.png",
+                "word/media/image23.png",
+                "word/media/image14.png",
+                "word/media/image10.png",
+                "word/media/image7.png"
+            ],
+            "estimated_pages": 1,
+            "formatting_marks": {
+                "b": 6,
+                "color": 6,
+                "hl": 6,
+                "u": 3
+            },
+            "has_comments": false,
+            "has_footnotes": false,
+            "has_tracked_changes": false,
+            "text_chars": 100,
+            "pages_note": "DOCX has no fixed pagination; estimated_pages comes from page-break hints only. The paragraph index is the authoritative locator.",
+            "content_modes": {
+                "selectable_text": true,
+                "embedded_images": true,
+                "scanned_pages": false
+            },
+            "body_text_sha256": "c8935b35cf9b1579289f6cbbb9dbcf35f2f133debe028dc2817981e37a31aef4",
+            "byte_identical_to": [],
+            "identical_body_text_to": [],
+            "source_family": "FAM-F",
+            "exam_session": "2024-02-19",
+            "document_kind": "exam_session",
+            "exam_date": "2024-02-19",
+            "subject_label": null,
+            "answer_keys_present": "almost none",
+            "handwritten_annotations": false,
+            "description": "Word file made only of low-resolution screenshots of the 19 February 2024 written test; questions transcribed from the images.",
+            "question_occurrences_extracted": 43,
+            "processing_status": "fully_processed_and_audited",
+            "units_inspected": "21 paragraphs (21 non-empty)"
+        },
+        {
+            "source_id": "SRC-008",
+            "original_filename": "Gastro&Endo February 2023 update(1).docx",
+            "file_type": "docx",
+            "bytes": 876548,
+            "sha256": "7b20fb49005190081a97d83c0c8b3b4020e9eb9d955b07c2093880d9447e8bcf",
+            "dump_dir": "work/dumps/SRC-008",
+            "accessible": true,
+            "zip_parts": 18,
+            "paragraphs_total": 1707,
+            "paragraphs_nonempty": 1705,
+            "tables": 0,
+            "images_referenced": 0,
+            "media_files": [],
+            "estimated_pages": 1,
+            "formatting_marks": {
+                "b": 521,
+                "bg": 38,
+                "color": 159,
+                "i": 12,
+                "u": 5
+            },
+            "has_comments": false,
+            "has_footnotes": false,
+            "has_tracked_changes": false,
+            "text_chars": 75128,
+            "pages_note": "DOCX has no fixed pagination; estimated_pages comes from page-break hints only. The paragraph index is the authoritative locator.",
+            "content_modes": {
+                "selectable_text": true,
+                "embedded_images": false,
+                "scanned_pages": false
+            },
+            "body_text_sha256": "5996a6022a36a995042db0d010e1cbc9af84304621f700f56894d028b9a10236",
+            "byte_identical_to": [],
+            "identical_body_text_to": [],
+            "source_family": "FAM-G",
+            "exam_session": null,
+            "document_kind": "compilation",
+            "exam_date": "compilation updated February 2023",
+            "subject_label": "Gastroenterology, Surgery, Endocrinology, Internal Medicine headings",
+            "answer_keys_present": "yes — student-marked (bold option), with coloured student comments",
+            "handwritten_annotations": false,
+            "description": "Large student compilation \"Gastro&Endo February 2023 update\" with bold answers and comments. One of three versions (SRC-008/009/010).",
+            "question_occurrences_extracted": 433,
+            "processing_status": "fully_processed_and_audited",
+            "units_inspected": "1707 paragraphs (1705 non-empty)"
+        },
+        {
+            "source_id": "SRC-009",
+            "original_filename": "Gastro&Endo February 2023 update-2.docx",
+            "file_type": "docx",
+            "bytes": 102107,
+            "sha256": "a3a3cf22f599ab53a3a7825fb0a0a3649c9c7e32cd68fc097df37abce9b434f6",
+            "dump_dir": "work/dumps/SRC-009",
+            "accessible": true,
+            "zip_parts": 9,
+            "paragraphs_total": 1708,
+            "paragraphs_nonempty": 1708,
+            "tables": 0,
+            "images_referenced": 0,
+            "media_files": [],
+            "estimated_pages": 1,
+            "formatting_marks": {
+                "b": 521,
+                "bg": 38,
+                "color": 159,
+                "i": 12,
+                "u": 5
+            },
+            "has_comments": false,
+            "has_footnotes": false,
+            "has_tracked_changes": false,
+            "text_chars": 75126,
+            "pages_note": "DOCX has no fixed pagination; estimated_pages comes from page-break hints only. The paragraph index is the authoritative locator.",
+            "content_modes": {
+                "selectable_text": true,
+                "embedded_images": false,
+                "scanned_pages": false
+            },
+            "body_text_sha256": "1fe1295ec071483a00296fcdaee6e1b39df20c44ecd24ee6460d4ddbba8e2717",
+            "byte_identical_to": [],
+            "identical_body_text_to": [],
+            "source_family": "FAM-G",
+            "exam_session": null,
+            "document_kind": "compilation",
+            "exam_date": "compilation updated February 2023",
+            "subject_label": "as SRC-008",
+            "answer_keys_present": "yes — student-marked (bold option), with coloured student comments",
+            "handwritten_annotations": false,
+            "description": "Version of the \"Gastro&Endo February 2023 update\" compilation (see SRC-008).",
+            "question_occurrences_extracted": 434,
+            "processing_status": "fully_processed_and_audited",
+            "units_inspected": "1708 paragraphs (1708 non-empty)"
+        },
+        {
+            "source_id": "SRC-010",
+            "original_filename": "Gastro&Endo February 2023 update.docx",
+            "file_type": "docx",
+            "bytes": 876780,
+            "sha256": "34bb3ab0046224503c27f5357e5ff574ac3ecda36f4537808013283b7d460d81",
+            "dump_dir": "work/dumps/SRC-010",
+            "accessible": true,
+            "zip_parts": 18,
+            "paragraphs_total": 1713,
+            "paragraphs_nonempty": 1709,
+            "tables": 0,
+            "images_referenced": 0,
+            "media_files": [],
+            "estimated_pages": 1,
+            "formatting_marks": {
+                "b": 523,
+                "bg": 38,
+                "color": 159,
+                "i": 12,
+                "u": 5
+            },
+            "has_comments": false,
+            "has_footnotes": false,
+            "has_tracked_changes": false,
+            "text_chars": 75246,
+            "pages_note": "DOCX has no fixed pagination; estimated_pages comes from page-break hints only. The paragraph index is the authoritative locator.",
+            "content_modes": {
+                "selectable_text": true,
+                "embedded_images": false,
+                "scanned_pages": false
+            },
+            "body_text_sha256": "d40e8506401fb578896facaa86f810bc55040a06611b91ea3e915fd3ff26b878",
+            "byte_identical_to": [],
+            "identical_body_text_to": [],
+            "source_family": "FAM-G",
+            "exam_session": null,
+            "document_kind": "compilation",
+            "exam_date": "compilation updated February 2023",
+            "subject_label": "as SRC-008",
+            "answer_keys_present": "yes — student-marked (bold option), with coloured student comments",
+            "handwritten_annotations": false,
+            "description": "Version of the \"Gastro&Endo February 2023 update\" compilation (see SRC-008).",
+            "question_occurrences_extracted": 434,
+            "processing_status": "fully_processed_and_audited",
+            "units_inspected": "1713 paragraphs (1709 non-empty)"
+        },
+        {
+            "source_id": "SRC-011",
+            "original_filename": "January 2026- 92_100.PDF.docx",
+            "file_type": "docx",
+            "bytes": 89188,
+            "sha256": "0c90faf10d3e8aaaa40a357ada7d42bc681c0ad45d2f10b2812e9a420b0bf06f",
+            "dump_dir": "work/dumps/SRC-011",
+            "accessible": true,
+            "zip_parts": 9,
+            "paragraphs_total": 1116,
+            "paragraphs_nonempty": 1116,
+            "tables": 0,
+            "images_referenced": 0,
+            "media_files": [],
+            "estimated_pages": 1,
+            "formatting_marks": {
+                "b": 178,
+                "color": 4353
+            },
+            "has_comments": false,
+            "has_footnotes": false,
+            "has_tracked_changes": false,
+            "text_chars": 24796,
+            "pages_note": "DOCX has no fixed pagination; estimated_pages comes from page-break hints only. The paragraph index is the authoritative locator.",
+            "content_modes": {
+                "selectable_text": true,
+                "embedded_images": false,
+                "scanned_pages": false
+            },
+            "body_text_sha256": "d67fb9f03ca2ffa9cdbf03c27577a2281baec78c6869c9c64a1ea148440f43b7",
+            "byte_identical_to": [],
+            "identical_body_text_to": [],
+            "source_family": "FAM-H",
+            "exam_session": "2026-01",
+            "document_kind": "exam_session",
+            "exam_date": "January 2026",
+            "subject_label": null,
+            "answer_keys_present": "no (OCR text of SRC-012; the ticks were lost in conversion)",
+            "handwritten_annotations": false,
+            "description": "OCR-derived Word version of the scanned PDF SRC-012 (January 2026 written test).",
+            "question_occurrences_extracted": 100,
+            "processing_status": "fully_processed_and_audited",
+            "units_inspected": "1116 paragraphs (1116 non-empty)"
+        },
+        {
+            "source_id": "SRC-012",
+            "original_filename": "January 2026- 92_100.PDF.pdf",
+            "file_type": "pdf",
+            "bytes": 20916470,
+            "sha256": "974c058af05ff454e420a602cb86d2e96d087fd693eb2271f66b56bec31b4636",
+            "dump_dir": "work/dumps/SRC-012",
+            "accessible": true,
+            "pages": 26,
+            "page_images": [
+                {
+                    "index": 1,
+                    "object": 32,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-001.png",
+                    "components": 1
+                },
+                {
+                    "index": 2,
+                    "object": 34,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-002.png",
+                    "components": 3
+                },
+                {
+                    "index": 3,
+                    "object": 36,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-003.png",
+                    "components": 1
+                },
+                {
+                    "index": 4,
+                    "object": 38,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-004.png",
+                    "components": 3
+                },
+                {
+                    "index": 5,
+                    "object": 40,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-005.png",
+                    "components": 1
+                },
+                {
+                    "index": 6,
+                    "object": 42,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-006.png",
+                    "components": 3
+                },
+                {
+                    "index": 7,
+                    "object": 44,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-007.png",
+                    "components": 1
+                },
+                {
+                    "index": 8,
+                    "object": 46,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-008.png",
+                    "components": 3
+                },
+                {
+                    "index": 9,
+                    "object": 48,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-009.png",
+                    "components": 1
+                },
+                {
+                    "index": 10,
+                    "object": 50,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-010.png",
+                    "components": 3
+                },
+                {
+                    "index": 11,
+                    "object": 52,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-011.png",
+                    "components": 1
+                },
+                {
+                    "index": 12,
+                    "object": 54,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-012.png",
+                    "components": 3
+                },
+                {
+                    "index": 13,
+                    "object": 56,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-013.png",
+                    "components": 1
+                },
+                {
+                    "index": 14,
+                    "object": 58,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-014.png",
+                    "components": 3
+                },
+                {
+                    "index": 15,
+                    "object": 60,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-015.png",
+                    "components": 1
+                },
+                {
+                    "index": 16,
+                    "object": 62,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-016.png",
+                    "components": 3
+                },
+                {
+                    "index": 17,
+                    "object": 64,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-017.png",
+                    "components": 1
+                },
+                {
+                    "index": 18,
+                    "object": 66,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-018.png",
+                    "components": 3
+                },
+                {
+                    "index": 19,
+                    "object": 68,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-019.png",
+                    "components": 1
+                },
+                {
+                    "index": 20,
+                    "object": 70,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-020.png",
+                    "components": 3
+                },
+                {
+                    "index": 21,
+                    "object": 72,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-021.png",
+                    "components": 1
+                },
+                {
+                    "index": 22,
+                    "object": 74,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-022.png",
+                    "components": 3
+                },
+                {
+                    "index": 23,
+                    "object": 76,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-023.png",
+                    "components": 1
+                },
+                {
+                    "index": 24,
+                    "object": 78,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-024.png",
+                    "components": 3
+                },
+                {
+                    "index": 25,
+                    "object": 80,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-025.png",
+                    "components": 1
+                },
+                {
+                    "index": 26,
+                    "object": 82,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-026.png",
+                    "components": 3
+                },
+                {
+                    "index": 27,
+                    "object": 84,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-027.png",
+                    "components": 1
+                },
+                {
+                    "index": 28,
+                    "object": 86,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-028.png",
+                    "components": 3
+                },
+                {
+                    "index": 29,
+                    "object": 88,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-029.png",
+                    "components": 1
+                },
+                {
+                    "index": 30,
+                    "object": 90,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-030.png",
+                    "components": 3
+                },
+                {
+                    "index": 31,
+                    "object": 92,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-031.png",
+                    "components": 1
+                },
+                {
+                    "index": 32,
+                    "object": 94,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-032.png",
+                    "components": 3
+                },
+                {
+                    "index": 33,
+                    "object": 96,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-033.png",
+                    "components": 1
+                },
+                {
+                    "index": 34,
+                    "object": 98,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-034.png",
+                    "components": 3
+                },
+                {
+                    "index": 35,
+                    "object": 100,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-035.png",
+                    "components": 1
+                },
+                {
+                    "index": 36,
+                    "object": 102,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-036.png",
+                    "components": 3
+                },
+                {
+                    "index": 37,
+                    "object": 104,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-037.png",
+                    "components": 1
+                },
+                {
+                    "index": 38,
+                    "object": 106,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-038.png",
+                    "components": 3
+                },
+                {
+                    "index": 39,
+                    "object": 108,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-039.png",
+                    "components": 1
+                },
+                {
+                    "index": 40,
+                    "object": 110,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-040.png",
+                    "components": 3
+                },
+                {
+                    "index": 41,
+                    "object": 112,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-041.png",
+                    "components": 1
+                },
+                {
+                    "index": 42,
+                    "object": 114,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-042.png",
+                    "components": 3
+                },
+                {
+                    "index": 43,
+                    "object": 116,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-043.png",
+                    "components": 1
+                },
+                {
+                    "index": 44,
+                    "object": 118,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-044.png",
+                    "components": 3
+                },
+                {
+                    "index": 45,
+                    "object": 120,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-045.png",
+                    "components": 1
+                },
+                {
+                    "index": 46,
+                    "object": 122,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-046.png",
+                    "components": 3
+                },
+                {
+                    "index": 47,
+                    "object": 124,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-047.png",
+                    "components": 1
+                },
+                {
+                    "index": 48,
+                    "object": 126,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-048.png",
+                    "components": 3
+                },
+                {
+                    "index": 49,
+                    "object": 128,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-049.png",
+                    "components": 1
+                },
+                {
+                    "index": 50,
+                    "object": 130,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-050.png",
+                    "components": 3
+                },
+                {
+                    "index": 51,
+                    "object": 132,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-051.png",
+                    "components": 1
+                },
+                {
+                    "index": 52,
+                    "object": 134,
+                    "width": 1800,
+                    "height": 2544,
+                    "file": "img-052.png",
+                    "components": 3
+                }
+            ],
+            "pdf_notes": [],
+            "text_chars": 0,
+            "content_modes": {
+                "selectable_text": false,
+                "embedded_images": true,
+                "scanned_pages": true
+            },
+            "byte_identical_to": [],
+            "source_family": "FAM-H",
+            "exam_session": "2026-01",
+            "document_kind": "exam_session",
+            "exam_date": "January 2026",
+            "subject_label": null,
+            "answer_keys_present": "student's selected answers visible (ticked); filename reports a score of 92/100",
+            "handwritten_annotations": false,
+            "description": "Scanned PDF of the January 2026 written test (100 questions, 26 pages) with the student's ticked answers.",
+            "question_occurrences_extracted": 100,
+            "processing_status": "fully_processed_and_audited",
+            "units_inspected": "26 pages"
+        },
+        {
+            "source_id": "SRC-013",
+            "original_filename": "writtenquestions .docx",
+            "file_type": "docx",
+            "bytes": 50664,
+            "sha256": "71908eedb431702010625cc2b87fa363c5270848a6c5f1abc04619e71f22957e",
+            "dump_dir": "work/dumps/SRC-013",
+            "accessible": true,
+            "zip_parts": 15,
+            "paragraphs_total": 1232,
+            "paragraphs_nonempty": 996,
+            "tables": 0,
+            "images_referenced": 0,
+            "media_files": [],
+            "estimated_pages": 1,
+            "formatting_marks": {
+                "b": 202
+            },
+            "has_comments": false,
+            "has_footnotes": false,
+            "has_tracked_changes": false,
+            "text_chars": 30134,
+            "pages_note": "DOCX has no fixed pagination; estimated_pages comes from page-break hints only. The paragraph index is the authoritative locator.",
+            "content_modes": {
+                "selectable_text": true,
+                "embedded_images": false,
+                "scanned_pages": false
+            },
+            "body_text_sha256": "4a05481e4ce3058e8e384a3b4beed2904816e5a59f3e045da52887a8dfbd5f15",
+            "byte_identical_to": [],
+            "identical_body_text_to": [],
+            "source_family": "FAM-I",
+            "exam_session": null,
+            "document_kind": "compilation",
+            "exam_date": null,
+            "subject_label": "Gastroenterology and other subject headings",
+            "answer_keys_present": "yes — student-marked (bold option)",
+            "handwritten_annotations": false,
+            "description": "Student compilation \"writtenquestions\" with bold answers. Near-identical to SRC-014.",
+            "question_occurrences_extracted": 224,
+            "processing_status": "fully_processed_and_audited",
+            "units_inspected": "1232 paragraphs (996 non-empty)"
+        },
+        {
+            "source_id": "SRC-014",
+            "original_filename": "writtenquestions_.docx",
+            "file_type": "docx",
+            "bytes": 50650,
+            "sha256": "b7e0a3528d019c9a015a8550d2261009aeac0ef97df77244179ad711ddc8d765",
+            "dump_dir": "work/dumps/SRC-014",
+            "accessible": true,
+            "zip_parts": 15,
+            "paragraphs_total": 1233,
+            "paragraphs_nonempty": 996,
+            "tables": 0,
+            "images_referenced": 0,
+            "media_files": [],
+            "estimated_pages": 1,
+            "formatting_marks": {
+                "b": 202
+            },
+            "has_comments": false,
+            "has_footnotes": false,
+            "has_tracked_changes": false,
+            "text_chars": 30236,
+            "pages_note": "DOCX has no fixed pagination; estimated_pages comes from page-break hints only. The paragraph index is the authoritative locator.",
+            "content_modes": {
+                "selectable_text": true,
+                "embedded_images": false,
+                "scanned_pages": false
+            },
+            "body_text_sha256": "0652622a0334913ffb5fc237cd90067bbb97d80eb7235951fef665a0dbad9a22",
+            "byte_identical_to": [],
+            "identical_body_text_to": [],
+            "source_family": "FAM-I",
+            "exam_session": null,
+            "document_kind": "compilation",
+            "exam_date": null,
+            "subject_label": "Gastroenterology and other subject headings",
+            "answer_keys_present": "yes — student-marked (bold option)",
+            "handwritten_annotations": false,
+            "description": "Student compilation \"writtenquestions\" with bold answers. Near-identical to SRC-013.",
+            "question_occurrences_extracted": 224,
+            "processing_status": "fully_processed_and_audited",
+            "units_inspected": "1233 paragraphs (996 non-empty)"
+        }
+    ],
+    "auxiliary_files": [
+        {
+            "filename": "._00 Endocrine metabolic and gastroenteric diseases.docx",
+            "bytes": 4096,
+            "sha256": "fcc90a317febb1464326690e03dbe6dabb9f50976ae12c9818c559393f7765cc",
+            "kind": "AppleDouble metadata sidecar (macOS resource fork / extended attributes)",
+            "contains_document_content": false,
+            "note": "Created by macOS when copying files to a non-Apple filesystem. Holds Finder metadata only; the document itself is the same-named file without the '._' prefix."
+        },
+        {
+            "filename": "._13 gennaio 2025 (96_100).pdf",
+            "bytes": 4096,
+            "sha256": "46f4229690d19cbd11f1578374b40e8f7e3d405a5d343da77123285ff7424e70",
+            "kind": "AppleDouble metadata sidecar (macOS resource fork / extended attributes)",
+            "contains_document_content": false,
+            "note": "Created by macOS when copying files to a non-Apple filesystem. Holds Finder metadata only; the document itself is the same-named file without the '._' prefix."
+        },
+        {
+            "filename": "._Copia di EMG written test january 2024 - most of the new mcqs (don_t look at the answers).docx",
+            "bytes": 4096,
+            "sha256": "8bc3b45a7a4e4abbd6af6cbfd9a605734eab3ea19d33238376f725ffc59093d2",
+            "kind": "AppleDouble metadata sidecar (macOS resource fork / extended attributes)",
+            "contains_document_content": false,
+            "note": "Created by macOS when copying files to a non-Apple filesystem. Holds Finder metadata only; the document itself is the same-named file without the '._' prefix."
+        },
+        {
+            "filename": "._EndoMet_Gastro_Master_Prompt.docx",
+            "bytes": 4096,
+            "sha256": "0fa23696bdecdcdea0b64d2b8b5716da641aa4ff9b0127b12685aed073205dd6",
+            "kind": "AppleDouble metadata sidecar (macOS resource fork / extended attributes)",
+            "contains_document_content": false,
+            "note": "Created by macOS when copying files to a non-Apple filesystem. Holds Finder metadata only; the document itself is the same-named file without the '._' prefix."
+        },
+        {
+            "filename": "._Exam 16th February 2023 (do not look at the answers).docx",
+            "bytes": 4096,
+            "sha256": "5535067375508b4199224c663aba657ab33ed9a6520a2da45bc5288659ab44f8",
+            "kind": "AppleDouble metadata sidecar (macOS resource fork / extended attributes)",
+            "contains_document_content": false,
+            "note": "Created by macOS when copying files to a non-Apple filesystem. Holds Finder metadata only; the document itself is the same-named file without the '._' prefix."
+        },
+        {
+            "filename": "._Exam 18th February 2022 (SOME ANSWERS ARE WRONG!)(2).docx",
+            "bytes": 4096,
+            "sha256": "713ebc5175a391e304487de163cd8b25c057f6bab60e4e86b32e091cee0f7c41",
+            "kind": "AppleDouble metadata sidecar (macOS resource fork / extended attributes)",
+            "contains_document_content": false,
+            "note": "Created by macOS when copying files to a non-Apple filesystem. Holds Finder metadata only; the document itself is the same-named file without the '._' prefix."
+        },
+        {
+            "filename": "._Exam 18th February 2022 (SOME ANSWERS ARE WRONG!).docx",
+            "bytes": 4096,
+            "sha256": "c21243d77f21243a922cfcdb8cecb98d301a662846f940e93e998d5449972c9d",
+            "kind": "AppleDouble metadata sidecar (macOS resource fork / extended attributes)",
+            "contains_document_content": false,
+            "note": "Created by macOS when copying files to a non-Apple filesystem. Holds Finder metadata only; the document itself is the same-named file without the '._' prefix."
+        },
+        {
+            "filename": "._Exam 19th February 2024.docx",
+            "bytes": 4096,
+            "sha256": "928eebc5ce0b7215a7a4eadde6461ff78b85354dc743d4ba3d41d9aef19e5add",
+            "kind": "AppleDouble metadata sidecar (macOS resource fork / extended attributes)",
+            "contains_document_content": false,
+            "note": "Created by macOS when copying files to a non-Apple filesystem. Holds Finder metadata only; the document itself is the same-named file without the '._' prefix."
+        },
+        {
+            "filename": "._Gastro&Endo February 2023 update(1).docx",
+            "bytes": 4096,
+            "sha256": "8429392d02cd4063949c61098e27fa9e7dba6cb0a1a05f7ea9b68181d8872d50",
+            "kind": "AppleDouble metadata sidecar (macOS resource fork / extended attributes)",
+            "contains_document_content": false,
+            "note": "Created by macOS when copying files to a non-Apple filesystem. Holds Finder metadata only; the document itself is the same-named file without the '._' prefix."
+        },
+        {
+            "filename": "._Gastro&Endo February 2023 update-2.docx",
+            "bytes": 4096,
+            "sha256": "fd4ce45803de9d4e3338180ceadac378698aacef266c3252844ce30214c54bc2",
+            "kind": "AppleDouble metadata sidecar (macOS resource fork / extended attributes)",
+            "contains_document_content": false,
+            "note": "Created by macOS when copying files to a non-Apple filesystem. Holds Finder metadata only; the document itself is the same-named file without the '._' prefix."
+        },
+        {
+            "filename": "._Gastro&Endo February 2023 update.docx",
+            "bytes": 4096,
+            "sha256": "3c02b7f436a482a33402ae153f9e9e74f49053ee9e40321a924f4ba8e8ad287d",
+            "kind": "AppleDouble metadata sidecar (macOS resource fork / extended attributes)",
+            "contains_document_content": false,
+            "note": "Created by macOS when copying files to a non-Apple filesystem. Holds Finder metadata only; the document itself is the same-named file without the '._' prefix."
+        },
+        {
+            "filename": "._January 2026- 92_100.PDF.docx",
+            "bytes": 4096,
+            "sha256": "4eb313a66cd01b1a5aafa139e5b11ba128a47ead409d33e33ddd7a0d43e5e334",
+            "kind": "AppleDouble metadata sidecar (macOS resource fork / extended attributes)",
+            "contains_document_content": false,
+            "note": "Created by macOS when copying files to a non-Apple filesystem. Holds Finder metadata only; the document itself is the same-named file without the '._' prefix."
+        },
+        {
+            "filename": "._January 2026- 92_100.PDF.pdf",
+            "bytes": 4096,
+            "sha256": "9ae6c0160bad8e3cd1d195d7b2291c024f348221ff8704e9dc66a225f305ea1c",
+            "kind": "AppleDouble metadata sidecar (macOS resource fork / extended attributes)",
+            "contains_document_content": false,
+            "note": "Created by macOS when copying files to a non-Apple filesystem. Holds Finder metadata only; the document itself is the same-named file without the '._' prefix."
+        },
+        {
+            "filename": "._writtenquestions .docx",
+            "bytes": 4096,
+            "sha256": "11b81b11902687f27ec6373e1bcf67df258d9158060719493aed431d2bc4d246",
+            "kind": "AppleDouble metadata sidecar (macOS resource fork / extended attributes)",
+            "contains_document_content": false,
+            "note": "Created by macOS when copying files to a non-Apple filesystem. Holds Finder metadata only; the document itself is the same-named file without the '._' prefix."
+        },
+        {
+            "filename": "._writtenquestions_.docx",
+            "bytes": 4096,
+            "sha256": "33fac99baa09a19a421272c639edc90f61920ec805a77f1f555d5223948ec0ee",
+            "kind": "AppleDouble metadata sidecar (macOS resource fork / extended attributes)",
+            "contains_document_content": false,
+            "note": "Created by macOS when copying files to a non-Apple filesystem. Holds Finder metadata only; the document itself is the same-named file without the '._' prefix."
+        },
+        {
+            "filename": "EndoMet_Gastro_Master_Prompt.docx",
+            "bytes": 33294,
+            "sha256": "063c67ed29affb980639b828c7b63d7df46b771f9f8bc037d39722cee3f1439e",
+            "kind": "project specification (master prompt)",
+            "contains_document_content": false,
+            "note": "Authoritative project instructions and syllabus. Contains only fictional mock-up figures, no examination questions; not treated as a question source."
+        }
+    ]
+}

@@ -1,0 +1,10 @@
+# The source documents (student material and scans) and the extraction work files stay on the
+# machine that built the bank; the repository holds the finished bank and the applications.
+/*.docx
+/*.pdf
+/._*
+bank/work/
+.claude/
+.DS_Store
+Thumbs.db
+tools/emgbank/target/

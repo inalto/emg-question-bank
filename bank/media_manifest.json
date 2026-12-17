@@ -1,0 +1,1920 @@
+{
+    "schema": "emgbank.media/1",
+    "note": "All media are source evidence (screenshots, scanned pages, photographs of exam sheets). Pages of SRC-002 and SRC-012 show the ticked answers of the student who sat the exam and must not be displayed before a question is answered.",
+    "total": 93,
+    "media": [
+        {
+            "media_id": "media/SRC-001/image2.jpg",
+            "source_id": "SRC-001",
+            "role": "source_embedded_image",
+            "reveals_answer_marks": false,
+            "bytes": 164827,
+            "sha256": "0d31528ca86bc952c1a60f13fd753aa5b0bdf1246ba592ecedd36f44d619a1a2",
+            "width": 1200,
+            "height": 1600,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000053",
+                "OCC-000054",
+                "OCC-000055",
+                "OCC-000056",
+                "OCC-000057",
+                "OCC-000058",
+                "OCC-000059"
+            ],
+            "used_by_questions": [
+                "Q-000053",
+                "Q-000054",
+                "Q-000055",
+                "Q-000056",
+                "Q-000057",
+                "Q-000058",
+                "Q-000059"
+            ]
+        },
+        {
+            "media_id": "media/SRC-001/image1.jpg",
+            "source_id": "SRC-001",
+            "role": "source_embedded_image",
+            "reveals_answer_marks": false,
+            "bytes": 124526,
+            "sha256": "bf1503efdfdb5fbb6a39c86f7135a90a5735b6c1a803538c6c1db3fc164f791b",
+            "width": 1200,
+            "height": 1600,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000060",
+                "OCC-000061",
+                "OCC-000062"
+            ],
+            "used_by_questions": [
+                "Q-000060",
+                "Q-000061",
+                "Q-000062"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-001.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 57517,
+            "sha256": "8627fb79665b262bc8218b4f811b3dd123e0e04be3487d25363e874f6874ef43",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000490",
+                "OCC-000491"
+            ],
+            "used_by_questions": [
+                "Q-000463",
+                "Q-000464"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-003.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 67770,
+            "sha256": "ab8b843a464bf4d6b3dfd53554ea42b63e84886681d37aec988901b665f77d35",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000492",
+                "OCC-000493"
+            ],
+            "used_by_questions": [
+                "Q-000465",
+                "Q-000466"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-004.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 59784,
+            "sha256": "e90eca37abf4b3e1d4bda17894c2e3aada0882a58468d7a1ede0224792466fed",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000494",
+                "OCC-000495"
+            ],
+            "used_by_questions": [
+                "Q-000467",
+                "Q-000468"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-005.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 55499,
+            "sha256": "7c5e02a9b78703a5db2ca3d74197f501d286cfc7d9afdba6cfb55effff8d1261",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000496",
+                "OCC-000497"
+            ],
+            "used_by_questions": [
+                "Q-000469",
+                "Q-000470"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-006.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 55880,
+            "sha256": "3a2b3a0cd9c5fbe17d371a3178c6b089eb41e50697ea79695d7b2088abd77d02",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000498",
+                "OCC-000499"
+            ],
+            "used_by_questions": [
+                "Q-000471",
+                "Q-000472"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-007.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 83420,
+            "sha256": "e4cdf20d231109d5603aaea04a34f586c71eb38a482b6e20f957626c6d2d55e9",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000500",
+                "OCC-000501"
+            ],
+            "used_by_questions": [
+                "Q-000473",
+                "Q-000474"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-008.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 63866,
+            "sha256": "20f4405e7355babc5864d346fe2342d950b9788fca1f15b297b540d35bd67a8d",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000502",
+                "OCC-000503"
+            ],
+            "used_by_questions": [
+                "Q-000475",
+                "Q-000476"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-009.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 67429,
+            "sha256": "6234e3006d3d8458a596987a3bcb1f47d048c465fa6ca31b0e5368d1c01e300e",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000504",
+                "OCC-000505"
+            ],
+            "used_by_questions": [
+                "Q-000477",
+                "Q-000478"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-010.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 61632,
+            "sha256": "8da371cd46f90a98ab9fd34653cdc889737e4f0afc9370fd462a179522a2ef71",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000506",
+                "OCC-000507"
+            ],
+            "used_by_questions": [
+                "Q-000479",
+                "Q-000480"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-011.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 79566,
+            "sha256": "1a0474d8b05202a0b12e6a4332a2a3e80a43506b4654eb18659e848e7023e7ef",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000508",
+                "OCC-000509"
+            ],
+            "used_by_questions": [
+                "Q-000481",
+                "Q-000482"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-012.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 64994,
+            "sha256": "902a32853b78a4347fcb08a6d37158838ae0f915c99fe91642646922072a9a6e",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000510",
+                "OCC-000511"
+            ],
+            "used_by_questions": [
+                "Q-000483",
+                "Q-000484"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-013.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 61101,
+            "sha256": "8efa402b32b56d743ce5b565889f8e8ffc58da398277d8d1555def24d226d7ce",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000512",
+                "OCC-000513"
+            ],
+            "used_by_questions": [
+                "Q-000485",
+                "Q-000486"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-014.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 66527,
+            "sha256": "a39577bfeb2a4d655ea8df48a56a60be50549f21408d46c655bda41a79a38261",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000514",
+                "OCC-000515"
+            ],
+            "used_by_questions": [
+                "Q-000487",
+                "Q-000488"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-015.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 61380,
+            "sha256": "4de915f5cfdb16853fa15edb4d770434d76b167086e3d4031cd89c1e5e3f4aff",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000516",
+                "OCC-000517"
+            ],
+            "used_by_questions": [
+                "Q-000489",
+                "Q-000490"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-016.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 63564,
+            "sha256": "01b21ad10f20a8fe7f470ba475fb6cbca27c47dc51e88a903c961fcdfc4374fa",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000518",
+                "OCC-000519"
+            ],
+            "used_by_questions": [
+                "Q-000491",
+                "Q-000492"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-017.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 56732,
+            "sha256": "c4cbbfaeca7dd259d96537523e46a3b04849d774b047b8a50275a4bd10a71ca0",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000520",
+                "OCC-000521"
+            ],
+            "used_by_questions": [
+                "Q-000493",
+                "Q-000494"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-018.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 75365,
+            "sha256": "faa093f2bce0644f89cb8197986eb5f7cf54e1a1191598c69a9dae7dc3ebe325",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000522",
+                "OCC-000523"
+            ],
+            "used_by_questions": [
+                "Q-000495",
+                "Q-000496"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-019.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 66343,
+            "sha256": "7bf1d4e22947be6810f00d6d430042620cf2ede6e2ebff08f9e92b7b6e2bb4cb",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000524",
+                "OCC-000525"
+            ],
+            "used_by_questions": [
+                "Q-000497",
+                "Q-000498"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-020.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 68843,
+            "sha256": "247289a93d2f9d4ae93d88155010129e0be2207f3a0461b49ece994bc90ee82b",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000526",
+                "OCC-000527",
+                "OCC-000528"
+            ],
+            "used_by_questions": [
+                "Q-000499",
+                "Q-000500",
+                "Q-000501"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-021.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 60349,
+            "sha256": "79b3f9922a8fe76be2ceea31e51c74d0110381f751f839e9e57b9d041b8fb460",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000529",
+                "OCC-000530"
+            ],
+            "used_by_questions": [
+                "Q-000502",
+                "Q-000503"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-022.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 55933,
+            "sha256": "987bb205dff86f1c92898daeecd380b98337c0749dbde06fcb2c38e65eebe19d",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000531",
+                "OCC-000532"
+            ],
+            "used_by_questions": [
+                "Q-000504",
+                "Q-000505"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-023.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 55893,
+            "sha256": "98555fe1b470030341bf86a9f9c4fec266af16229833b75b5da23de9ef5d5174",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000533",
+                "OCC-000534"
+            ],
+            "used_by_questions": [
+                "Q-000506",
+                "Q-000507"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-024.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 53792,
+            "sha256": "98c902a39155071822f3ce4aaee2dfae71b3e26dfa0df9d6186180e52568cfff",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000535",
+                "OCC-000536"
+            ],
+            "used_by_questions": [
+                "Q-000122",
+                "Q-000508"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-025.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 62785,
+            "sha256": "8947792c2f91b65cd8bf6a08dfe1590dbe7fec9831d53670aa23eef96782d32c",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000537",
+                "OCC-000538"
+            ],
+            "used_by_questions": [
+                "Q-000509",
+                "Q-000510"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-026.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 63958,
+            "sha256": "73c8bbf960bd466434fa8dcf13625ee72d7b45fc85c277a0ae5ee9b35686c0e8",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000539",
+                "OCC-000540"
+            ],
+            "used_by_questions": [
+                "Q-000511",
+                "Q-000512"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-027.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 73364,
+            "sha256": "69c9c0bdfdc667675a58b79908e552f2db4d42340c0a6757bba296f18016657c",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000541",
+                "OCC-000542"
+            ],
+            "used_by_questions": [
+                "Q-000513",
+                "Q-000514"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-028.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 65092,
+            "sha256": "61a587cdcdbf426efb2ba03ace435cfa74c22338a0c5573c5cd1f9b7c5d7f1a2",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000543",
+                "OCC-000544"
+            ],
+            "used_by_questions": [
+                "Q-000515",
+                "Q-000516"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-029.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 65914,
+            "sha256": "cf3607b80a3429c32150366abc68edb63ac30f24bc459201758f57fdafe7b568",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000545",
+                "OCC-000546"
+            ],
+            "used_by_questions": [
+                "Q-000517",
+                "Q-000518"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-030.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 75871,
+            "sha256": "c2dba7e2e40a5364723407ab64855d6f0875bbeb60ac6fb073d4b20d315a4970",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000547",
+                "OCC-000548"
+            ],
+            "used_by_questions": [
+                "Q-000519",
+                "Q-000520"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-031.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 58446,
+            "sha256": "7d6c7ef0c74860189f20e930bf66ef687e269b1d5a3577d18be884bc003567d0",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000549",
+                "OCC-000550"
+            ],
+            "used_by_questions": [
+                "Q-000521",
+                "Q-000522"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-032.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 67292,
+            "sha256": "d05d896f061219237ed99dfacfe72012694d8dad5c28c3fe6e0781ea01317b36",
+            "width": 1428,
+            "height": 656,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000551",
+                "OCC-000552",
+                "OCC-000553"
+            ],
+            "used_by_questions": [
+                "Q-000523",
+                "Q-000524",
+                "Q-000525"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-033.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 78302,
+            "sha256": "d609a41a43870a5db224ea44ec968d8eec5cb6cb0152f95c461ef7b2e61f90e5",
+            "width": 1440,
+            "height": 664,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000553",
+                "OCC-000554",
+                "OCC-000555"
+            ],
+            "used_by_questions": [
+                "Q-000525",
+                "Q-000526",
+                "Q-000527"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-034.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 62845,
+            "sha256": "a76d14edaf318ae7bc501316b024ac7583fde358273c69632343b411c3155a49",
+            "width": 1432,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000555",
+                "OCC-000556"
+            ],
+            "used_by_questions": [
+                "Q-000527",
+                "Q-000528"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-035.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 68674,
+            "sha256": "5e782aabc9d79cf5fa7d3ec099b229b6589a6c578e64d22b28720c3366faf32f",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000557",
+                "OCC-000558"
+            ],
+            "used_by_questions": [
+                "Q-000529",
+                "Q-000530"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-036.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 66643,
+            "sha256": "6ff82611f9c02a533dd9fdda32fae71d0948f5dbd67ae6b2a00d558594ad9ed7",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000559",
+                "OCC-000560"
+            ],
+            "used_by_questions": [
+                "Q-000531",
+                "Q-000532"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-037.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 58712,
+            "sha256": "93e3a60959d9bc30ee3dcb3690832dc821fb9a151578721b844d4c9d7c282dc0",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000561",
+                "OCC-000562"
+            ],
+            "used_by_questions": [
+                "Q-000533",
+                "Q-000534"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-038.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 58009,
+            "sha256": "192e6633e093c5d2df68cc0efee2cd8bac8e8e81f3fff73ae521cb9540dc629c",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000562",
+                "OCC-000563",
+                "OCC-000564"
+            ],
+            "used_by_questions": [
+                "Q-000534",
+                "Q-000535",
+                "Q-000536"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-039.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 57825,
+            "sha256": "f5ef0ac2ecfdc075566d4c1f37bf4f2589067c9ac1e928f675df263998ec9055",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000565",
+                "OCC-000566"
+            ],
+            "used_by_questions": [
+                "Q-000537",
+                "Q-000538"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-040.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 69874,
+            "sha256": "0540c80d92246e1ae3aaac3d357ed9db6b636a8d702cc263e647c72d6d1e70f4",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000567",
+                "OCC-000568"
+            ],
+            "used_by_questions": [
+                "Q-000539",
+                "Q-000540"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-041.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 57892,
+            "sha256": "c8419c8b9ecc05f354c595549fbe077a1dcc9a28443368140aa2cc8518cf32c9",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000569",
+                "OCC-000570"
+            ],
+            "used_by_questions": [
+                "Q-000541",
+                "Q-000542"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-042.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 69399,
+            "sha256": "757b1f1c6fbfa8845f524f884474f86799b97dda53ee38069df7b10074c69115",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000571",
+                "OCC-000572"
+            ],
+            "used_by_questions": [
+                "Q-000543",
+                "Q-000544"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-043.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 75289,
+            "sha256": "c4559fe119d49a84a5f8f1105ed85812b146ac6d9721a4cbfa1e215acc79a4d0",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000573",
+                "OCC-000574",
+                "OCC-000575"
+            ],
+            "used_by_questions": [
+                "Q-000545",
+                "Q-000546",
+                "Q-000547"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-044.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 65667,
+            "sha256": "ce1d9d0fb6e945573f9f1cb46d551eb72a30e3a60314b1cf731fd38367758a2c",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000576",
+                "OCC-000577"
+            ],
+            "used_by_questions": [
+                "Q-000548",
+                "Q-000549"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-045.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 60830,
+            "sha256": "204625671daba27cc4d2b7db0c8f038e3e4a3ed84f453c84e40452357e53d565",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000578",
+                "OCC-000579"
+            ],
+            "used_by_questions": [
+                "Q-000550",
+                "Q-000551"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-046.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 61911,
+            "sha256": "c4d852469cc1573e71fab9668614cb4597760671ba1e185484256235ac9c9de6",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000580",
+                "OCC-000581"
+            ],
+            "used_by_questions": [
+                "Q-000552",
+                "Q-000553"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-047.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 68910,
+            "sha256": "929563fd662573a9ea029d53d957e52e7dd50dbb1039e08d1f25049e1b19f278",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000582",
+                "OCC-000583"
+            ],
+            "used_by_questions": [
+                "Q-000554",
+                "Q-000555"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-048.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 58225,
+            "sha256": "85803da068c86d3a8c43931cebc69be16936a59e503c5b457dc688aaabb4a1f7",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000584",
+                "OCC-000585"
+            ],
+            "used_by_questions": [
+                "Q-000556",
+                "Q-000557"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-049.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 57455,
+            "sha256": "418c1a206e1fdc0a51491c443ba23c7e872cbadb08f7f325cafd1b7dd3d58513",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000586",
+                "OCC-000587"
+            ],
+            "used_by_questions": [
+                "Q-000558",
+                "Q-000559"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-050.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 66282,
+            "sha256": "599a01b0ed23d3e055f56a138684a59023f572662acd203673f28fc8cc3b974c",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000588",
+                "OCC-000589"
+            ],
+            "used_by_questions": [
+                "Q-000560",
+                "Q-000561"
+            ]
+        },
+        {
+            "media_id": "media/SRC-002/img-051.jpg",
+            "source_id": "SRC-002",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 74390,
+            "sha256": "a657069d8c7df4b533e0cc0db7c55bd0e1d05e27601e4d5895e2cfdccc16f441",
+            "width": 1440,
+            "height": 588,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000589",
+                "OCC-000590",
+                "OCC-000591"
+            ],
+            "used_by_questions": [
+                "Q-000561",
+                "Q-000562",
+                "Q-000563"
+            ]
+        },
+        {
+            "media_id": "media/SRC-007/image16.png",
+            "source_id": "SRC-007",
+            "role": "source_embedded_image",
+            "reveals_answer_marks": false,
+            "bytes": 39309,
+            "sha256": "e4a2d078f63d66307f6340aacc99d47b8516763eac8e788428bb4d4befb76179",
+            "width": 458,
+            "height": 346,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000948",
+                "OCC-000949",
+                "OCC-000950"
+            ],
+            "used_by_questions": [
+                "Q-000728",
+                "Q-000729",
+                "Q-000730"
+            ]
+        },
+        {
+            "media_id": "media/SRC-007/image14.png",
+            "source_id": "SRC-007",
+            "role": "source_embedded_image",
+            "reveals_answer_marks": false,
+            "bytes": 45834,
+            "sha256": "3d23295896de86335e5ba8a1c3f63823d1458df08e217296faf5ac0f8de0d884",
+            "width": 468,
+            "height": 367,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000951",
+                "OCC-000952",
+                "OCC-000953"
+            ],
+            "used_by_questions": [
+                "Q-000539",
+                "Q-000630",
+                "Q-000731"
+            ]
+        },
+        {
+            "media_id": "media/SRC-007/image20.png",
+            "source_id": "SRC-007",
+            "role": "source_embedded_image",
+            "reveals_answer_marks": false,
+            "bytes": 26157,
+            "sha256": "f643d49d28fd3a94b39734318589f5a1fab52534b02b17a54d2108a02edc3f3c",
+            "width": 352,
+            "height": 273,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000954",
+                "OCC-000955",
+                "OCC-000956"
+            ],
+            "used_by_questions": [
+                "Q-000732",
+                "Q-000733",
+                "Q-000734"
+            ]
+        },
+        {
+            "media_id": "media/SRC-007/image3.png",
+            "source_id": "SRC-007",
+            "role": "source_embedded_image",
+            "reveals_answer_marks": false,
+            "bytes": 21772,
+            "sha256": "2b51a0b7ff5eb0f2b409979a0fab68fc5516990e4115defbe58188eb87cd395e",
+            "width": 354,
+            "height": 267,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000957",
+                "OCC-000958",
+                "OCC-000959"
+            ],
+            "used_by_questions": [
+                "Q-000465",
+                "Q-000507",
+                "Q-000613"
+            ]
+        },
+        {
+            "media_id": "media/SRC-007/image12.png",
+            "source_id": "SRC-007",
+            "role": "source_embedded_image",
+            "reveals_answer_marks": false,
+            "bytes": 26676,
+            "sha256": "b3f42e2f4671b2be828e681a28e44804fb6bf64267b53bbe18dd0716c6574892",
+            "width": 360,
+            "height": 282,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000960",
+                "OCC-000961",
+                "OCC-000962"
+            ],
+            "used_by_questions": [
+                "Q-000605",
+                "Q-000703",
+                "Q-000735"
+            ]
+        },
+        {
+            "media_id": "media/SRC-007/image7.png",
+            "source_id": "SRC-007",
+            "role": "source_embedded_image",
+            "reveals_answer_marks": false,
+            "bytes": 21165,
+            "sha256": "8fb20977680825a4c474e6f05807be674bd34baeee8211c05ef7731b4164d055",
+            "width": 375,
+            "height": 229,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000963",
+                "OCC-000964"
+            ],
+            "used_by_questions": [
+                "Q-000537",
+                "Q-000736"
+            ]
+        },
+        {
+            "media_id": "media/SRC-007/image13.png",
+            "source_id": "SRC-007",
+            "role": "source_embedded_image",
+            "reveals_answer_marks": false,
+            "bytes": 25193,
+            "sha256": "21b1c99cfd2683a620b2c364cf251336a3e9c207850c421ceef10821dcad4f3a",
+            "width": 364,
+            "height": 283,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000965",
+                "OCC-000966",
+                "OCC-000967"
+            ],
+            "used_by_questions": [
+                "Q-000535",
+                "Q-000542",
+                "Q-000737"
+            ]
+        },
+        {
+            "media_id": "media/SRC-007/image17.png",
+            "source_id": "SRC-007",
+            "role": "source_embedded_image",
+            "reveals_answer_marks": false,
+            "bytes": 29922,
+            "sha256": "0d01d1153bfa50b44b8126246716c8a0072f3b477fb1dbfeab5a68e25e5c6b5f",
+            "width": 362,
+            "height": 292,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000968",
+                "OCC-000969",
+                "OCC-000970"
+            ],
+            "used_by_questions": [
+                "Q-000478",
+                "Q-000582",
+                "Q-000738"
+            ]
+        },
+        {
+            "media_id": "media/SRC-007/image4.png",
+            "source_id": "SRC-007",
+            "role": "source_embedded_image",
+            "reveals_answer_marks": false,
+            "bytes": 25288,
+            "sha256": "ae1c2e03c855215e8f84aa607077671a040f40de99f45459aa233bccbc052ffb",
+            "width": 361,
+            "height": 267,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000971",
+                "OCC-000972",
+                "OCC-000973"
+            ],
+            "used_by_questions": [
+                "Q-000614",
+                "Q-000652",
+                "Q-000739"
+            ]
+        },
+        {
+            "media_id": "media/SRC-007/image25.png",
+            "source_id": "SRC-007",
+            "role": "source_embedded_image",
+            "reveals_answer_marks": false,
+            "bytes": 28230,
+            "sha256": "cf605f99aed2cc519f5f7e7552fb73dfdd3f93ff6a7c158f6c8abc4d630e6164",
+            "width": 363,
+            "height": 285,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000974",
+                "OCC-000975",
+                "OCC-000976"
+            ],
+            "used_by_questions": [
+                "Q-000553",
+                "Q-000601",
+                "Q-000740"
+            ]
+        },
+        {
+            "media_id": "media/SRC-007/image15.png",
+            "source_id": "SRC-007",
+            "role": "source_embedded_image",
+            "reveals_answer_marks": false,
+            "bytes": 24924,
+            "sha256": "c3218716571938cb4ad803df8d66c3202e3eee74aa0f9dc92718decc28d26433",
+            "width": 366,
+            "height": 287,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000977",
+                "OCC-000978",
+                "OCC-000979"
+            ],
+            "used_by_questions": [
+                "Q-000642",
+                "Q-000741",
+                "Q-000742"
+            ]
+        },
+        {
+            "media_id": "media/SRC-007/image22.png",
+            "source_id": "SRC-007",
+            "role": "source_embedded_image",
+            "reveals_answer_marks": false,
+            "bytes": 34300,
+            "sha256": "3f3cd8c79ced6ce28a4c3d0a433e4b74ff086daf35eef72a71436062e391911f",
+            "width": 400,
+            "height": 319,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000980",
+                "OCC-000981",
+                "OCC-000982"
+            ],
+            "used_by_questions": [
+                "Q-000562",
+                "Q-000599",
+                "Q-000742"
+            ]
+        },
+        {
+            "media_id": "media/SRC-007/image23.png",
+            "source_id": "SRC-007",
+            "role": "source_embedded_image",
+            "reveals_answer_marks": false,
+            "bytes": 22628,
+            "sha256": "da459407c0cf220dd25f3f27ed058e8d3234dbb9024a1ad055dfcf6312ea3b3b",
+            "width": 416,
+            "height": 259,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000983",
+                "OCC-000984"
+            ],
+            "used_by_questions": [
+                "Q-000631",
+                "Q-000743"
+            ]
+        },
+        {
+            "media_id": "media/SRC-007/image24.png",
+            "source_id": "SRC-007",
+            "role": "source_embedded_image",
+            "reveals_answer_marks": false,
+            "bytes": 22929,
+            "sha256": "0e57643ffc86073318707e85d0b1be6b4a1ea8020ef72b72713580f23b4545b4",
+            "width": 336,
+            "height": 268,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000985",
+                "OCC-000986",
+                "OCC-000987"
+            ],
+            "used_by_questions": [
+                "Q-000492",
+                "Q-000584",
+                "Q-000744"
+            ]
+        },
+        {
+            "media_id": "media/SRC-007/image26.png",
+            "source_id": "SRC-007",
+            "role": "source_embedded_image",
+            "reveals_answer_marks": false,
+            "bytes": 27298,
+            "sha256": "486fa2ca3ea58d8eff0d1548e77be28906721310c4045282af73e96f98756baa",
+            "width": 358,
+            "height": 287,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-000988",
+                "OCC-000989",
+                "OCC-000990"
+            ],
+            "used_by_questions": [
+                "Q-000564",
+                "Q-000639",
+                "Q-000647"
+            ]
+        },
+        {
+            "media_id": "media/SRC-012/img-002.png",
+            "source_id": "SRC-012",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 406891,
+            "sha256": "67a14b322a3d4776e9e01dee313f28a74ae7cd95e4077460594eca8b698c9bd3",
+            "width": 1800,
+            "height": 2544,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-002392",
+                "OCC-002393",
+                "OCC-002394",
+                "OCC-002395"
+            ],
+            "used_by_questions": [
+                "Q-000500",
+                "Q-000504",
+                "Q-000511",
+                "Q-000563"
+            ]
+        },
+        {
+            "media_id": "media/SRC-012/img-004.png",
+            "source_id": "SRC-012",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 407153,
+            "sha256": "8b38be29ca58a0f52b628ad824b6e3a07c5d126fc32dfc6bd5648d6114055e49",
+            "width": 1800,
+            "height": 2544,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-002396",
+                "OCC-002397",
+                "OCC-002398",
+                "OCC-002399"
+            ],
+            "used_by_questions": [
+                "Q-000468",
+                "Q-000488",
+                "Q-000513",
+                "Q-000525"
+            ]
+        },
+        {
+            "media_id": "media/SRC-012/img-006.png",
+            "source_id": "SRC-012",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 393683,
+            "sha256": "5fcd55b7184363a6a801fe2537c431fa8873a9d909ad0fb5be0e156e78e795c5",
+            "width": 1800,
+            "height": 2544,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-002400",
+                "OCC-002401",
+                "OCC-002402",
+                "OCC-002403"
+            ],
+            "used_by_questions": [
+                "Q-000475",
+                "Q-000506",
+                "Q-000519",
+                "Q-000556"
+            ]
+        },
+        {
+            "media_id": "media/SRC-012/img-008.png",
+            "source_id": "SRC-012",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 339170,
+            "sha256": "d7174a477385bbd7bac58bbea0526bf34ab00dc9afbc3f2f672c30a2ed5d8bc0",
+            "width": 1800,
+            "height": 2544,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-002404",
+                "OCC-002405",
+                "OCC-002406",
+                "OCC-002407"
+            ],
+            "used_by_questions": [
+                "Q-000516",
+                "Q-000524",
+                "Q-000538",
+                "Q-000957"
+            ]
+        },
+        {
+            "media_id": "media/SRC-012/img-010.png",
+            "source_id": "SRC-012",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 291219,
+            "sha256": "6af4075350cb5e9f2c4c29a526c176a66801dd833eb4e0dca8136b28f2c3c274",
+            "width": 1800,
+            "height": 2544,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-002408",
+                "OCC-002409",
+                "OCC-002410",
+                "OCC-002411"
+            ],
+            "used_by_questions": [
+                "Q-000492",
+                "Q-000493",
+                "Q-000496",
+                "Q-000554"
+            ]
+        },
+        {
+            "media_id": "media/SRC-012/img-012.png",
+            "source_id": "SRC-012",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 335996,
+            "sha256": "afc85bdfb6a42748f4cc531aa3173df4b63f0bfb884eb5d05f727e366b8a06bf",
+            "width": 1800,
+            "height": 2544,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-002412",
+                "OCC-002413",
+                "OCC-002414",
+                "OCC-002415"
+            ],
+            "used_by_questions": [
+                "Q-000481",
+                "Q-000485",
+                "Q-000526",
+                "Q-000546"
+            ]
+        },
+        {
+            "media_id": "media/SRC-012/img-014.png",
+            "source_id": "SRC-012",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 330720,
+            "sha256": "350f70ddfb272dc58a41c974d99637bac86708b74299a1346329ccfbac657e63",
+            "width": 1800,
+            "height": 2544,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-002416",
+                "OCC-002417",
+                "OCC-002418",
+                "OCC-002419"
+            ],
+            "used_by_questions": [
+                "Q-000471",
+                "Q-000480",
+                "Q-000501",
+                "Q-000531"
+            ]
+        },
+        {
+            "media_id": "media/SRC-012/img-016.png",
+            "source_id": "SRC-012",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 350733,
+            "sha256": "1a85fe5b72323c35d67ad8b71d920092096a44b5ce34a3a0bc4f66dba97d9bc6",
+            "width": 1800,
+            "height": 2544,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-002420",
+                "OCC-002421",
+                "OCC-002422",
+                "OCC-002423"
+            ],
+            "used_by_questions": [
+                "Q-000483",
+                "Q-000484",
+                "Q-000487",
+                "Q-000518"
+            ]
+        },
+        {
+            "media_id": "media/SRC-012/img-018.png",
+            "source_id": "SRC-012",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 430767,
+            "sha256": "6d9fe6a91162b37a612454d52a4d9095ad76627b8c27a1777a33148fc641ee3d",
+            "width": 1800,
+            "height": 2544,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-002424",
+                "OCC-002425",
+                "OCC-002426",
+                "OCC-002427"
+            ],
+            "used_by_questions": [
+                "Q-000528",
+                "Q-000541",
+                "Q-000543",
+                "Q-000547"
+            ]
+        },
+        {
+            "media_id": "media/SRC-012/img-020.png",
+            "source_id": "SRC-012",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 335110,
+            "sha256": "ce0be20707bf15c805ea39b55ff47459f53b63c4877a8799973ef66b5db3ac20",
+            "width": 1800,
+            "height": 2544,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-002428",
+                "OCC-002429",
+                "OCC-002430",
+                "OCC-002431"
+            ],
+            "used_by_questions": [
+                "Q-000486",
+                "Q-000505",
+                "Q-000510",
+                "Q-000548"
+            ]
+        },
+        {
+            "media_id": "media/SRC-012/img-022.png",
+            "source_id": "SRC-012",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 345418,
+            "sha256": "400832556436ff94302537015c4d3c8b8db7ffb1001b40cb3ffb5c81ebb63d6e",
+            "width": 1800,
+            "height": 2544,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-002432",
+                "OCC-002433",
+                "OCC-002434",
+                "OCC-002435"
+            ],
+            "used_by_questions": [
+                "Q-000477",
+                "Q-000502",
+                "Q-000523",
+                "Q-000549"
+            ]
+        },
+        {
+            "media_id": "media/SRC-012/img-024.png",
+            "source_id": "SRC-012",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 271529,
+            "sha256": "69a7518fb199d6264ba996f01a652ab62b954986b247beb396bab4cbee5596a2",
+            "width": 1800,
+            "height": 2544,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-002436",
+                "OCC-002437",
+                "OCC-002438"
+            ],
+            "used_by_questions": [
+                "Q-000512",
+                "Q-000515",
+                "Q-000560"
+            ]
+        },
+        {
+            "media_id": "media/SRC-012/img-026.png",
+            "source_id": "SRC-012",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 372362,
+            "sha256": "98541a62310b10f7bd9c9bd4ffb4b98317de8a416a1471cff6b0c1ecb1b1cab8",
+            "width": 1800,
+            "height": 2544,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-002439",
+                "OCC-002440",
+                "OCC-002441",
+                "OCC-002442"
+            ],
+            "used_by_questions": [
+                "Q-000466",
+                "Q-000479",
+                "Q-000537",
+                "Q-000562"
+            ]
+        },
+        {
+            "media_id": "media/SRC-012/img-028.png",
+            "source_id": "SRC-012",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 285960,
+            "sha256": "8cfce6ed878c79f58d7f5b296459f7a4f860098907d69c9d786b3623a4e63141",
+            "width": 1800,
+            "height": 2544,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-002443",
+                "OCC-002444",
+                "OCC-002445",
+                "OCC-002446"
+            ],
+            "used_by_questions": [
+                "Q-000489",
+                "Q-000530",
+                "Q-000552",
+                "Q-000559"
+            ]
+        },
+        {
+            "media_id": "media/SRC-012/img-030.png",
+            "source_id": "SRC-012",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 416594,
+            "sha256": "56d37bec2588adae53bd55df2fac46dbd82785f4c0dc58cc7e71d326652eccb5",
+            "width": 1800,
+            "height": 2544,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-002447",
+                "OCC-002448",
+                "OCC-002449",
+                "OCC-002450"
+            ],
+            "used_by_questions": [
+                "Q-000490",
+                "Q-000495",
+                "Q-000497",
+                "Q-000532"
+            ]
+        },
+        {
+            "media_id": "media/SRC-012/img-032.png",
+            "source_id": "SRC-012",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 364549,
+            "sha256": "b6443ccdc91ae66db7b99edd851b205049f4fae0bbc54755c9df71a2100cb1df",
+            "width": 1800,
+            "height": 2544,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-002451",
+                "OCC-002452",
+                "OCC-002453",
+                "OCC-002454"
+            ],
+            "used_by_questions": [
+                "Q-000122",
+                "Q-000521",
+                "Q-000539",
+                "Q-000550"
+            ]
+        },
+        {
+            "media_id": "media/SRC-012/img-034.png",
+            "source_id": "SRC-012",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 391942,
+            "sha256": "94bb6842874a2ccfbf28b1275a04e0b7d319a7f0599b02bc81ef7cef15335f91",
+            "width": 1800,
+            "height": 2544,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-002455",
+                "OCC-002456",
+                "OCC-002457",
+                "OCC-002458"
+            ],
+            "used_by_questions": [
+                "Q-000465",
+                "Q-000472",
+                "Q-000509",
+                "Q-000544"
+            ]
+        },
+        {
+            "media_id": "media/SRC-012/img-036.png",
+            "source_id": "SRC-012",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 326155,
+            "sha256": "d7e090fe711a462629c0f66151b35cd774ebe95a1d70446b5ba61427bfd14605",
+            "width": 1800,
+            "height": 2544,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-002459",
+                "OCC-002460",
+                "OCC-002461",
+                "OCC-002462"
+            ],
+            "used_by_questions": [
+                "Q-000491",
+                "Q-000553",
+                "Q-000558",
+                "Q-001044"
+            ]
+        },
+        {
+            "media_id": "media/SRC-012/img-038.png",
+            "source_id": "SRC-012",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 339588,
+            "sha256": "df1d494346d941405511df5646f9dafde0c33e67c50b63171d380fa5c48a7991",
+            "width": 1800,
+            "height": 2544,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-002463",
+                "OCC-002464",
+                "OCC-002465",
+                "OCC-002466"
+            ],
+            "used_by_questions": [
+                "Q-000464",
+                "Q-000482",
+                "Q-000542",
+                "Q-000551"
+            ]
+        },
+        {
+            "media_id": "media/SRC-012/img-040.png",
+            "source_id": "SRC-012",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 328274,
+            "sha256": "158b6e2a2f327047dfc35a105cf571bd97a36014f70f163638eb957ee39d0f3b",
+            "width": 1800,
+            "height": 2544,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-002467",
+                "OCC-002468",
+                "OCC-002469"
+            ],
+            "used_by_questions": [
+                "Q-000474",
+                "Q-000517",
+                "Q-000555"
+            ]
+        },
+        {
+            "media_id": "media/SRC-012/img-042.png",
+            "source_id": "SRC-012",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 490211,
+            "sha256": "39b3e8753ccde5f61ca671c73a8f39c06e3f234a190f58d9bcef3e85b4cb1709",
+            "width": 1800,
+            "height": 2544,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-002470",
+                "OCC-002471",
+                "OCC-002472",
+                "OCC-002473"
+            ],
+            "used_by_questions": [
+                "Q-000478",
+                "Q-000514",
+                "Q-000529",
+                "Q-000561"
+            ]
+        },
+        {
+            "media_id": "media/SRC-012/img-044.png",
+            "source_id": "SRC-012",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 367290,
+            "sha256": "182209fe8aff17cc2044e7fb79d80137b6f8e783276fddfc8e38767d639b830e",
+            "width": 1800,
+            "height": 2544,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-002474",
+                "OCC-002475",
+                "OCC-002476",
+                "OCC-002477"
+            ],
+            "used_by_questions": [
+                "Q-000476",
+                "Q-000522",
+                "Q-000534",
+                "Q-000540"
+            ]
+        },
+        {
+            "media_id": "media/SRC-012/img-046.png",
+            "source_id": "SRC-012",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 316808,
+            "sha256": "3c038d10ba5c8f464cbb593bee1ff02b45c0fac76c5de26f33aaa8c214614e6d",
+            "width": 1800,
+            "height": 2544,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-002478",
+                "OCC-002479",
+                "OCC-002480",
+                "OCC-002481"
+            ],
+            "used_by_questions": [
+                "Q-000463",
+                "Q-000498",
+                "Q-000503",
+                "Q-000507"
+            ]
+        },
+        {
+            "media_id": "media/SRC-012/img-048.png",
+            "source_id": "SRC-012",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 413991,
+            "sha256": "417c361b415a97868d4cc4c361712edf3cd082d20b1899af96598266b59988c4",
+            "width": 1800,
+            "height": 2544,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-002482",
+                "OCC-002483",
+                "OCC-002484",
+                "OCC-002485"
+            ],
+            "used_by_questions": [
+                "Q-000467",
+                "Q-000527",
+                "Q-000533",
+                "Q-000713"
+            ]
+        },
+        {
+            "media_id": "media/SRC-012/img-050.png",
+            "source_id": "SRC-012",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 284603,
+            "sha256": "e656676d2c1c570b2393f32a8e30c033060e6f81fc1f609f753968688d8835b3",
+            "width": 1800,
+            "height": 2544,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-002486",
+                "OCC-002487",
+                "OCC-002488",
+                "OCC-002489"
+            ],
+            "used_by_questions": [
+                "Q-000469",
+                "Q-000508",
+                "Q-000535",
+                "Q-000536"
+            ]
+        },
+        {
+            "media_id": "media/SRC-012/img-052.png",
+            "source_id": "SRC-012",
+            "role": "source_scan_page",
+            "reveals_answer_marks": true,
+            "bytes": 226590,
+            "sha256": "d640f52f8320fc6ca5e05ad5554ec2e3e3e45e8a22ff481967e70acacb9663d7",
+            "width": 1800,
+            "height": 2544,
+            "missing": false,
+            "used_by_occurrences": [
+                "OCC-002490",
+                "OCC-002491"
+            ],
+            "used_by_questions": [
+                "Q-000470",
+                "Q-000473"
+            ]
+        }
+    ]
+}

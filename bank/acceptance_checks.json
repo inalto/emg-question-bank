@@ -1,0 +1,61 @@
+{
+    "generated": "2026-12-16",
+    "all_pass": true,
+    "checks": [
+        {
+            "criterion": "1. Every supplied source is represented in the source inventory",
+            "pass": true,
+            "detail": "14 source files on disk, 14 in sources.json; not accessible: 0"
+        },
+        {
+            "criterion": "2. Every accessible page or section has an audit status",
+            "pass": true,
+            "detail": "150 page/section units in 97 chunks; unaudited chunks: 0; coverage gaps: 0"
+        },
+        {
+            "criterion": "3. Every extracted occurrence has a unique occurrence ID",
+            "pass": true,
+            "detail": "2939 occurrences, 2939 unique IDs"
+        },
+        {
+            "criterion": "4. Every occurrence maps to a canonical question",
+            "pass": true,
+            "detail": "0 unmapped, 0 mapped to more than one question"
+        },
+        {
+            "criterion": "5. Every canonical question has at least one valid source occurrence",
+            "pass": true,
+            "detail": "0 questions without a valid occurrence"
+        },
+        {
+            "criterion": "6. Every option has a valid stable identifier",
+            "pass": true,
+            "detail": "0 invalid or duplicate option IDs"
+        },
+        {
+            "criterion": "7. Every stored answer references an existing option",
+            "pass": true,
+            "detail": "0 questions with a dangling answer reference"
+        },
+        {
+            "criterion": "8. Every question has a subject classification or an explicit unresolved classification",
+            "pass": true,
+            "detail": "0 questions without classification"
+        },
+        {
+            "criterion": "9. No required media files are missing without an explicit quality flag",
+            "pass": true,
+            "detail": "93 media files in manifest; 0 unflagged missing references"
+        },
+        {
+            "criterion": "10. No duplicate IDs or orphan records",
+            "pass": true,
+            "detail": "1083 question IDs, 1083 unique; 0 dangling cross-references"
+        },
+        {
+            "criterion": "11. Counts reconcile across source inventory, occurrence database and canonical database",
+            "pass": true,
+            "detail": "occurrences 2939 = sum over sources 2939 = sum over canonical questions 2939; audited final count 2939"
+        }
+    ]
+}
