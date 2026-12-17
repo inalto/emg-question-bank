@@ -81,3 +81,17 @@ The review reported 47 findings (several duplicated across reviewers). A second,
 - Timer accuracy across device sleep was not tested (the clock uses wall time, so it should end on wake).
 - Medical correctness of answers was not tested against literature — see README, "Answer reliability".
 - The Rust crate in `tools/emgbank/` was never compiled or run.
+
+## 6. Desktop application (Tauri) — 17 December 2026
+
+| Check | Where | Result |
+|---|---|---|
+| Parity: 284 requests recorded from Laravel replayed against the Rust API (public view of all 1,083 questions, one scored submission per question, 70 browser filter combinations, 190 detail views, error cases) | Windows 11 x64, macOS arm64 | identical JSON for all 281 successful requests; same status for the 3 error cases |
+| No answer in any public view; detail view reveals only on request; scoring by option ID | Windows, macOS | pass |
+| Release build and installers | Windows (MSI 15 MB, setup.exe 14 MB), macOS arm64 (.app 27 MB, .dmg 15 MB) | built |
+| End-to-end in the real application window (driven through the web view's debugging port): dashboard, study question with feedback, search, detail with scan image, exam of 5 with results, progress page, error for an unknown question, no console errors or content-security-policy violations | Windows | pass |
+| Start-up of the built app | macOS (started over SSH, stayed running, database opened) | pass; the window itself was not looked at |
+
+Not tested on the desktop app: the native "save file" dialog used by Export (it needs a person to click),
+the file picker for Import inside the app window, Linux outside CI, installation from the installers on a
+clean machine, and Intel Macs.
