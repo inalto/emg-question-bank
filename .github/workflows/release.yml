@@ -38,7 +38,7 @@ jobs:
           php artisan migrate --force
           php artisan bank:import
           php artisan test
-          node --test tests/js
+          node --test tests/js/logic.test.mjs
       - name: Prepare desktop front end, database and parity fixture
         run: node desktop/scripts/prepare.mjs
       - uses: actions/upload-artifact@v4
