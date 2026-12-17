@@ -40,7 +40,7 @@ content, validates every record, and reports problems in the `import_issues` tab
 ```powershell
 cd webapp
 php artisan test              # 20 server tests (uses database/testing.sqlite)
-node --test tests/js          # 11 tests of shuffling and progress logic
+node --test tests/js/logic.test.mjs   # 11 tests of shuffling and progress logic
 ```
 
 ## Desktop application (Windows, macOS, Linux)

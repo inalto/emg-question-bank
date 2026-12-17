@@ -95,3 +95,9 @@ The review reported 47 findings (several duplicated across reviewers). A second,
 Not tested on the desktop app: the native "save file" dialog used by Export (it needs a person to click),
 the file picker for Import inside the app window, Linux outside CI, installation from the installers on a
 clean machine, and Intel Macs.
+
+**Release build (GitHub Actions, tag v1.0.0, run 49981587116):** web-app tests (20 PHP, 11 JS) passed on
+Linux; the Rust parity tests passed on Windows, macOS and Linux; installers were built and attached to the
+release: Windows `.msi` and `-setup.exe`, macOS universal `.dmg`, Linux `.deb`, `.rpm` and `.AppImage`.
+The two earlier runs failed on CI-only test invocation details (an empty PHPUnit suite folder, a folder
+argument to `node --test`), both fixed. The CI-built installers themselves were not installed or started.
